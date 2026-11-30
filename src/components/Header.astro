@@ -1,5 +1,13 @@
 ---
 import { services, navLinks, servicePath, subServicePath } from '@/data/services';
+const moreLinks = [
+  { href: '/about/', label: 'About' },
+  { href: '/projects/', label: 'Projects' },
+  { href: '/service-areas/', label: 'Service Areas' },
+  { href: '/faq/', label: 'FAQ' },
+  { href: '/contact/', label: 'Contact' }
+];
+const isMoreActive = moreLinks.some(({ href }) => Astro.url.pathname.replace(/\/$/, '') === href.replace(/\/$/, ''));
 ---
 
 <header class="site-header">
@@ -9,7 +17,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       <span class="brand-text">Pro Surface Works</span>
     </a>
     <nav class="desktop-nav" aria-label="Primary navigation">
-      {navLinks.map((link) => (
+      {navLinks.filter((link) => link.label !== 'About').map((link) => (
         link.label === 'Services' ? (
           <div class="nav-service" data-services-menu>
             <button class="services-trigger" type="button" data-services-toggle aria-expanded="false" aria-controls="services-mega">
@@ -39,6 +47,12 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
           <a href={link.href} data-close-services>{link.label}</a>
         )
       ))}
+      <div class="nav-more" data-more-menu>
+        <button class="more-trigger" type="button" data-more-toggle aria-expanded="false" aria-controls="more-menu" aria-current={isMoreActive ? 'page' : undefined}>More <span class="chevron" aria-hidden="true"></span></button>
+        <div class="more-dropdown" id="more-menu">
+          {moreLinks.map((link) => <a href={link.href} aria-current={Astro.url.pathname.replace(/\/$/, '') === link.href.replace(/\/$/, '') ? 'page' : undefined}>{link.label}</a>)}
+        </div>
+      </div>
     </nav>
     <div class="nav-actions">
       <a class="call-link" href="tel:+6585979456" aria-label="Call Pro Surface Works">
@@ -76,8 +90,15 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
         ))}
       </div>
     </div>
-    <a href="/about/">About</a>
     <a href="/blog/">Blog</a>
+    <div class="mobile-services-wrap mobile-more-wrap">
+      <button class="mobile-services-toggle" type="button" data-mobile-more-toggle aria-expanded="false" aria-controls="mobile-more-menu" aria-current={isMoreActive ? 'page' : undefined}>
+        <span>More</span><span class="chevron" aria-hidden="true"></span>
+      </button>
+      <div class="mobile-services mobile-more" id="mobile-more-menu" inert>
+        {moreLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+      </div>
+    </div>
     <a class="quote-link mobile" href="/contact/">Get a Quote</a>
   </div>
 </header>
@@ -95,6 +116,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
 
   .site-header.is-scrolled,
   .site-header.services-open,
+  .site-header:has(.nav-more.is-open),
   body.menu-open .site-header {
     color: var(--white);
     background: rgba(7, 21, 37, 0.94);
@@ -198,6 +220,15 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
     gap: 10px;
     justify-self: end;
   }
+
+  .nav-more { position: relative; }
+  .more-trigger { display: inline-flex; align-items: center; gap: 8px; padding: 25px 2px; border: 0; background: transparent; color: inherit; font-weight: 800; cursor: pointer; transition: color 180ms ease; }
+  .more-trigger:hover, .more-trigger:focus-visible, .more-trigger[aria-current="page"], .nav-more.is-open .more-trigger { color: var(--gold); }
+  .nav-more.is-open .chevron { transform: rotate(225deg); }
+  .more-dropdown { position: absolute; z-index: 60; top: 100%; left: 50%; width: 210px; padding: 9px; border: 1px solid rgba(191,240,255,.28); border-radius: 14px; background: linear-gradient(135deg, #143a66, #1e63b5 70%, #19c2d1); box-shadow: 0 26px 76px rgba(3,10,22,.38), inset 0 1px 0 rgba(255,255,255,.22); opacity: 0; visibility: hidden; pointer-events: none; transform: translate(-50%, -8px); transition: opacity 210ms ease, transform 210ms var(--ease-premium), visibility 210ms; }
+  .nav-more.is-open .more-dropdown { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }
+  .more-dropdown a { display: block; padding: 11px 12px; border-radius: 8px; color: #fff; }
+  .more-dropdown a:hover, .more-dropdown a:focus-visible, .more-dropdown a[aria-current="page"] { color: #fff; background: rgba(219,250,255,.18); transform: translateX(2px); }
 
   .services-trigger {
     display: inline-flex;
@@ -792,6 +823,9 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       opacity: 1;
     }
 
+    .mobile-more a { display: block; min-height: 44px; padding: 12px; border-radius: 8px; color: rgba(248,252,255,.96); font-weight: 780; }
+    .mobile-more a:hover, .mobile-more a:focus-visible { background: rgba(219,250,255,.13); }
+
     .mobile-services-toggle {
       gap: 8px;
     }
@@ -965,4 +999,35 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
     }
   }
 </style>
+
+<script>
+  const more = document.querySelector<HTMLElement>('[data-more-menu]');
+  const toggle = document.querySelector<HTMLButtonElement>('[data-more-toggle]');
+  const mobileToggle = document.querySelector<HTMLButtonElement>('[data-mobile-more-toggle]');
+  const mobileWrap = document.querySelector<HTMLElement>('.mobile-more-wrap');
+  const mobileMenu = document.querySelector<HTMLElement>('#mobile-more-menu');
+  const hover = window.matchMedia('(hover: hover) and (pointer: fine)');
+  let timer: number | undefined;
+  const setMore = (open: boolean) => {
+    window.clearTimeout(timer);
+    more?.classList.toggle('is-open', open);
+    toggle?.setAttribute('aria-expanded', String(open));
+  };
+  const closeSoon = () => { window.clearTimeout(timer); timer = window.setTimeout(() => setMore(false), 180); };
+  toggle?.addEventListener('click', () => setMore(!more?.classList.contains('is-open')));
+  more?.addEventListener('pointerenter', (event) => { if (hover.matches && event.pointerType === 'mouse') setMore(true); });
+  more?.addEventListener('pointerleave', (event) => { if (hover.matches && event.pointerType === 'mouse') closeSoon(); });
+  more?.addEventListener('focusout', (event) => { if (!more.contains(event.relatedTarget as Node | null)) closeSoon(); });
+  more?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMore(false)));
+  document.addEventListener('click', (event) => { if (!more?.contains(event.target as Node)) setMore(false); });
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') { setMore(false); if (mobileToggle?.getAttribute('aria-expanded') === 'true') setMobileMore(false); } });
+  const setMobileMore = (open: boolean) => {
+    mobileWrap?.classList.toggle('is-open', open);
+    mobileToggle?.setAttribute('aria-expanded', String(open));
+    if (mobileMenu) mobileMenu.inert = !open;
+  };
+  mobileToggle?.addEventListener('click', () => setMobileMore(mobileToggle.getAttribute('aria-expanded') !== 'true'));
+  document.querySelectorAll('.mobile-panel a, [data-menu-toggle]').forEach((element) => element.addEventListener('click', () => setMobileMore(false)));
+  hover.addEventListener?.('change', () => setMore(false));
+</script>
 
