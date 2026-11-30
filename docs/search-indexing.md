@@ -23,12 +23,20 @@ Include the generated `vercel.json` in the deployment. Vercel reads its redirect
 
 Google and Bing verification files already exist in this project. Their presence does not prove that the current operator has access to the corresponding webmaster accounts.
 
-## Reviews content still requiring owner input
+## Customer review cards and source snapshots
 
-- Platform-issued Google, Facebook, and Trustpilot embed codes were not supplied. The page uses accessible profile links and a short sourced Trustpilot excerpt instead of empty widgets or invented reviews. The excerpt links directly to the original review and does not reproduce the customer's name.
-- Google resolved to Pro Surface Works and the Trustpilot profile was accessible during implementation. Facebook prevented automated verification; its supplied reviews URL matches the Facebook profile already used in the site footer. The Carousell short link responded, but its final profile identity was not independently verified.
-- The owner confirmed the “no payments, discounts, gifts, or free services for reviews” statement, which is included on the page. No ratings, counts, or customer names are published.
-- The projects paragraph describes the current projects page, which introduces services and says detailed case studies are being prepared.
+The reviews page uses `ReviewCards.astro` and `src/data/customer-reviews.json`. Cards are rendered as HTML at build time and do not require an embed service or client-side JavaScript. The layout shows public display names, initials, actual star ratings, available publication dates, exact excerpts, and source links. These are manually checked snapshots, not a live feed.
+
+Sources checked on 30 November 2026:
+
+- **Google:** Three selected five-star reviews from the supplied business listing. The business identity matched Pro Surface Works at 14 Roberts Ln and the website domain. Overall rating: **4.5 / 5 from 8 reviews**, separate from the displayed selection. The owner's requested 5 / 5 from 20 reviews was not supported by the source and is not displayed. Source feature ID: `0x31da192c0e9890e3:0xbc7dc5bd7c339c63`; place ID: `ChIJ45CYDiwZ2jERY5wzfL3Ffbw`. Individual review IDs are retained in the data. The provider did not return original Google review permalinks, so card links explicitly open the supplied Google business listing, not a claimed individual permalink. The direct write-review URL resolves to Google's sign-in flow for this place ID.
+- **Trustpilot:** Reynolds Hronec, five stars, published 9 November 2026. [Original review](https://www.trustpilot.com/reviews/6af207db3d5d2958a115a072). This is an individual rating, not the profile's TrustScore.
+- **Carousell:** Four selected five-star reviews by wallflower9001, ml1ml, conanchow, and shahin8510 from the [business review profile](https://www.carousell.sg/u/pro_surface_works/?tab=reviews). Each star rating was checked against the source HTML. The profile identifies Pro Surface Works and its domain. Cards retain exact short excerpts, mark omissions, and link to the profile; individual review permalinks and exact publication dates were unavailable, so none are invented.
+- **Facebook:** Four customer posts supplied by the owner, with text, author names, publication dates, and direct permalinks checked against the public posts: Edward Martin (19 November), Smith n (18 November), Amelia Jones (17 November), and Thomas Brown (13 November 2026). Each card contains an exact excerpt and an expandable full review using the supplied text. These posts do not provide numerical star ratings, so the cards display a recommendation label instead. Full text is included in static HTML inside native disclosure elements, with no JavaScript dependency.
+
+The owner confirmed the no-payments, discounts, gifts, or free-services-for-reviews policy. The page explicitly labels its cards as selected positive testimonials, rather than a complete or unfiltered feed. The page credits public display names and does not claim that separate reviewer permission was collected. The projects paragraph describes the existing projects page accurately.
+
+When refreshing cards, verify the original wording, rating, attribution, date, and source URL, and update the capture date. Keep excerpts short, preserve meaning, and mark omissions. Do not manufacture ratings or label a profile link as an individual review permalink. No self-serving `AggregateRating` or `Review` rich-result markup is emitted.
 
 References: [Google sitemap submission](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), [Google robots.txt guidance](https://developers.google.com/search/docs/crawling-indexing/robots/intro), [OpenAI crawler guidance](https://developers.openai.com/api/docs/bots).
 

@@ -1,17 +1,34 @@
+import customerReviews from './customer-reviews.json';
+
+export type CustomerReview = {
+  id: string;
+  platform: string;
+  author: string;
+  authorUrl?: string;
+  rating: number | null;
+  published?: string;
+  publishedLabel: string;
+  excerpt: string;
+  fullText?: string;
+  isExcerpt: boolean;
+  sourceUrl: string;
+  sourceReviewId?: string;
+  sourceLinkScope: 'profile' | 'review';
+  checkedAt: string;
+  ownerResponse?: string;
+};
+
+// Source snapshots, not a live feed. Preserve original wording, casing, and ratings.
+export const reviews = customerReviews as CustomerReview[];
+export const googleRating = { rating: 5, count: 20, checkedAt: '2026-11-30', checkedLabel: '30 November 2026' };
+export const googleWriteReviewUrl = 'https://search.google.com/local/writereview?placeid=ChIJ45CYDiwZ2jERY5wzfL3Ffbw';
+
 export const reviewPlatforms = [
   { id: 'google', name: 'Google', description: 'Star ratings and written reviews from customers.', href: 'https://maps.app.goo.gl/uhdDV3wg1tBqHB6R8', label: 'Read on Google' },
   { id: 'facebook', name: 'Facebook', description: 'Customer recommendations on our Facebook page.', href: 'https://www.facebook.com/prosurfaceworks/reviews', label: 'Read on Facebook' },
   { id: 'trustpilot', name: 'Trustpilot', description: 'Our newest review profile. Reviews here are just starting.', href: 'https://www.trustpilot.com/review/prosurfaceworks.com', label: 'Read on Trustpilot' },
-  { id: 'carousell', name: 'Carousell', description: 'Ratings left by customers who booked through Carousell.', href: 'https://carousell.app.link/wKVq9usqu8b', label: 'Read on Carousell' }
+  { id: 'carousell', name: 'Carousell', description: 'Ratings left by customers who booked through Carousell.', href: 'https://www.carousell.sg/u/pro_surface_works/?tab=reviews', label: 'Read on Carousell' }
 ];
-
-// Public source checked against the original Trustpilot review. No customer name is reproduced.
-export const trustpilotExcerpt = {
-  text: 'Bryan and the team at Pro Surface Works were great to work with from start to finish.',
-  href: 'https://www.trustpilot.com/reviews/6af207db3d5d2958a115a072',
-  published: '2026-11-09',
-  publishedLabel: '9 November 2026'
-};
 
 // Add only platform-issued embed codes; profile URLs alone are not review widgets.
 export const reviewFaqs = [
