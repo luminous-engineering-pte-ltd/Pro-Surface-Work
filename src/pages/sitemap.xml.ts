@@ -1,9 +1,11 @@
 import { corePages, services, servicePath, subServicePath } from '@/data/services';
+import { articles } from '@/data/blog';
 
 export function GET() {
   const site = 'https://prosurfaceworks.com';
   const urls = [
     ...corePages.map((page) => page.href),
+    ...articles.map((article) => `/blog/${article.slug}/`),
     ...services.map((service) => servicePath(service)),
     ...services.flatMap((service) => service.subServices.map((subService) => subServicePath(service, subService)))
   ];

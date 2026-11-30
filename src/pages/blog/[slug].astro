@@ -1,0 +1,25 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import BlogArticle from '@/components/BlogArticle.astro';
+import { articles } from '@/data/blog';
+
+export function getStaticPaths() {
+  return articles.map((article) => ({ params: { slug: article.slug }, props: { article } }));
+}
+const { article } = Astro.props;
+const canonical = new URL(`/blog/${article.slug}/`, Astro.site).toString();
+const image = article.hasImage ? new URL(article.image, Astro.site).toString() : undefined;
+const schema = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: article.title, description: article.description, mainEntityOfPage: canonical, ...(image ? { image } : {}) };
+---
+<BaseLayout title={article.title} description={article.description} canonical={canonical} image={image} schema={schema}>
+  <BlogArticle article={article} />
+</BaseLayout>
+
+<style>
+  :global(.site-header) {
+    background: rgba(7, 21, 37, 0.94);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 14px 40px rgba(7, 21, 37, 0.2);
+    backdrop-filter: blur(18px);
+  }
+</style>
