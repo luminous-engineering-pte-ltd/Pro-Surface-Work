@@ -159,19 +159,42 @@ const schemaItems = [baseSchema, ...(Array.isArray(schema) ? schema : schema ? [
 
       const mobileServicesWrap = document.querySelector('.mobile-services-wrap');
       const mobileServicesToggle = document.querySelector('[data-mobile-services-toggle]');
+      const mobileServicesList = document.querySelector('#mobile-services-list');
 
       mobileServicesToggle?.addEventListener('click', () => {
         const isOpen = !mobileServicesWrap?.classList.contains('is-open');
         mobileServicesWrap?.classList.toggle('is-open', isOpen);
         mobileServicesToggle.setAttribute('aria-expanded', String(isOpen));
+        if (mobileServicesList instanceof HTMLElement) mobileServicesList.inert = !isOpen;
       });
 
       document.querySelectorAll('.mobile-service-toggle').forEach((button) => {
         button.addEventListener('click', () => {
           const parent = button.closest('.mobile-service');
           const isOpen = !parent?.classList.contains('is-open');
+          document.querySelectorAll('.mobile-service').forEach((category) => {
+            category.classList.remove('is-open');
+            category.querySelector('.mobile-service-toggle')?.setAttribute('aria-expanded', 'false');
+            const content = category.querySelector('.mobile-service-content');
+            if (content instanceof HTMLElement) content.inert = true;
+          });
           parent?.classList.toggle('is-open', isOpen);
           button.setAttribute('aria-expanded', String(isOpen));
+          const content = parent?.querySelector('.mobile-service-content');
+          if (content instanceof HTMLElement) content.inert = !isOpen;
+          if (isOpen && parent) {
+            window.setTimeout(() => {
+              const panel = document.querySelector('.mobile-panel');
+              if (!(panel instanceof HTMLElement)) return;
+              const categoryTop = parent.getBoundingClientRect().top;
+              const panelTop = panel.getBoundingClientRect().top;
+              const categoryBottom = parent.getBoundingClientRect().bottom;
+              const panelBottom = panel.getBoundingClientRect().bottom;
+              if (categoryBottom > panelBottom || categoryTop < panelTop) {
+                panel.scrollTo({ top: panel.scrollTop + categoryTop - panelTop - 8, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+              }
+            }, 280);
+          }
         });
       });
 
