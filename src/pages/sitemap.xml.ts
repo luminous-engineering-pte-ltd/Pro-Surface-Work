@@ -1,10 +1,15 @@
 import { corePages, services, servicePath, subServicePath } from '@/data/services';
+<<<<<<< HEAD
 import seo from '@/data/seo.json';
 import type { APIContext } from 'astro';
+=======
+import { articles } from '@/data/blog';
+>>>>>>> umayer
 
 export function GET({ site }: APIContext) {
   const urls = [
     ...corePages.map((page) => page.href),
+    ...articles.map((article) => `/blog/${article.slug}/`),
     ...services.map((service) => servicePath(service)),
     ...services.flatMap((service) => service.subServices.map((subService) => subServicePath(service, subService)))
   ].filter((url) => !seo.noindexPaths.includes(url));

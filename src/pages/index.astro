@@ -9,16 +9,14 @@ import { pageCopy, faqSchema } from '@/data/pageCopy';
 
 const page = pageCopy.home;
 const heroImage = '/images/home-banner.jpeg';
-const heading = page.intro.find((block) => block.kind === 'heading')?.text;
-const lead = page.intro.find((block) => block.kind === 'paragraph')?.text;
 ---
 
 <BaseLayout title={page.title} description={page.description} image={heroImage} schema={faqSchema(page)}>
   <section class="hero home-hero" style={heroStyle(heroImage)}>
     <div class="container hero-copy">
       <div class="eyebrow">{page.intro.find((block) => block.kind === 'eyebrow')?.text}</div>
-      <h1>{heading}</h1>
-      <p>{lead}</p>
+      <h1>Floor, Marble &amp; Parquet Polishing and Restoration Services in Singapore</h1>
+      <p>Pro Surface Works specialises in professional floor polishing, marble polishing, parquet polishing and repair, wood sanding and varnishing, tile regrouting, and complete surface restoration services for residential and commercial properties across Singapore—all delivered by our dedicated in-house team.</p>
       <div class="hero-actions">
         <a class="btn light" href="/contact/">Get a Free Quote</a>
         <a class="btn ghost" href="/services/">Explore Services</a>

@@ -1,0 +1,28 @@
+---
+const { article, index = 0 } = Astro.props;
+---
+<article class="blog-card reveal" style={`--reveal-delay: ${index * 120}ms`}>
+  <a href={`/blog/${article.slug}/`} class="blog-card-link">
+    {article.hasImage && <div class="image-wrap"><img src={article.image} alt={article.alt} width="1672" height="941" loading="lazy" /></div>}
+    <div class="blog-card-copy">
+      <h3>{article.title}</h3>
+      <p>{article.description}</p>
+      <span class="read-more">Read More <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+</article>
+<style>
+  .blog-card { min-width: 0; border: 1px solid transparent; border-radius: var(--card-radius); background: linear-gradient(white, white) padding-box, var(--accent-gradient) border-box; overflow: hidden; box-shadow: var(--card-shadow); transition: transform .5s var(--ease-premium), opacity .5s ease, box-shadow .3s ease; text-align: left; }
+  .blog-card.reveal.is-visible:hover, .blog-card.reveal.is-visible:focus-within { transform: translateY(-5px); box-shadow: var(--card-shadow-hover); }
+  .blog-card-link { display: flex; flex-direction: column; height: 100%; color: var(--ink); text-decoration: none; }
+  .image-wrap { overflow: hidden; }
+  img { display: block; width: 100%; height: auto; aspect-ratio: 1672 / 941; object-fit: cover; transition: transform .6s var(--ease-premium); }
+  .blog-card:hover img, .blog-card:focus-within img { transform: scale(1.045); }
+  .blog-card-copy { display: flex; flex: 1; flex-direction: column; padding: clamp(24px, 3vw, 36px); }
+  h3 { color: var(--ink); font-size: clamp(1.6rem, 2.4vw, 2rem); line-height: 1.16; margin: 0 0 16px; }
+  p { color: var(--muted); line-height: 1.7; margin: 0 0 24px; }
+  .read-more { color: var(--green-2); font-weight: 800; margin-top: auto; }
+  .read-more span { display: inline-block; margin-left: .35em; transition: transform .25s ease; }
+  .blog-card:hover .read-more span, .blog-card:focus-within .read-more span { transform: translateX(5px); }
+  @media (prefers-reduced-motion: reduce) { .blog-card, img, .read-more span { transition: none; } .blog-card.reveal.is-visible:hover, .blog-card.reveal.is-visible:focus-within, .blog-card:hover img, .blog-card:focus-within img, .blog-card:hover .read-more span, .blog-card:focus-within .read-more span { transform: none; } }
+</style>

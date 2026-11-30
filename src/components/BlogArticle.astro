@@ -1,0 +1,105 @@
+---
+const { article } = Astro.props;
+const escape = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const runs = (paragraph: any) => (paragraph.elements ?? []).map((element: any) => {
+  const run = element.textRun;
+  if (!run) return '';
+  let text = escape(run.content.replace(/\n$/, ''));
+  if (run.textStyle?.bold) text = `<strong>${text}</strong>`;
+  if (run.textStyle?.italic) text = `<em>${text}</em>`;
+  if (run.textStyle?.link?.url && /^https?:\/\//i.test(run.textStyle.link.url)) text = `<a href="${escape(run.textStyle.link.url)}">${text}</a>`;
+  return text;
+}).join('');
+let listOpen = false;
+let titleSkipped = false;
+let html = '';
+for (const block of article.blocks) {
+  if (block.paragraph) {
+    const paragraph = block.paragraph;
+    const content = runs(paragraph);
+    if (!titleSkipped && paragraph.paragraphStyle?.namedStyleType === 'HEADING_1') { titleSkipped = true; continue; }
+    if (paragraph.bullet) {
+      if (!listOpen) { html += '<ul>'; listOpen = true; }
+      html += `<li>${content}</li>`;
+      continue;
+    }
+    if (listOpen) { html += '</ul>'; listOpen = false; }
+    if (!content.trim()) continue;
+    const style = paragraph.paragraphStyle?.namedStyleType;
+    const tag = style === 'HEADING_2' ? 'h2' : style === 'HEADING_3' ? 'h3' : 'p';
+    html += `<${tag} class="reveal">${content}</${tag}>`;
+  } else if (block.table) {
+    if (listOpen) { html += '</ul>'; listOpen = false; }
+    html += '<div class="table-wrap reveal"><table><tbody>';
+    for (const [index, row] of block.table.tableRows.entries()) {
+      html += '<tr>';
+      for (const cell of row.tableCells) {
+        const tag = index === 0 ? 'th' : 'td';
+        html += `<${tag}>${cell.content.map((part: any) => part.paragraph ? runs(part.paragraph) : '').join('<br>')}</${tag}>`;
+      }
+      html += '</tr>';
+    }
+    html += '</tbody></table></div>';
+  }
+}
+if (listOpen) html += '</ul>';
+---
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<article class="article">
+  <header class="article-hero">
+    <div class="article-inner">
+      <a class="back reveal" href="/blog/">← Back to Blog</a>
+      <h1 class="reveal">{article.title}</h1>
+      {article.hasImage && <img class="featured reveal" src={article.image} alt={article.alt} width="1672" height="941" />}
+    </div>
+  </header>
+  <div class="article-inner article-content">
+    <div class="article-body" set:html={html} />
+    <a class="back" href="/blog/">← Back to Blog</a>
+  </div>
+</article>
+<script>
+  const progress = document.querySelector<HTMLElement>('.reading-progress span');
+  const article = document.querySelector<HTMLElement>('.article');
+  let ticking = false;
+  const updateProgress = () => {
+    if (!progress || !article) return;
+    const top = article.getBoundingClientRect().top + window.scrollY;
+    const distance = Math.max(1, article.offsetHeight - window.innerHeight);
+    progress.style.transform = `scaleX(${Math.min(1, Math.max(0, (window.scrollY - top) / distance))})`;
+    ticking = false;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); } }, { passive: true });
+  window.addEventListener('resize', updateProgress, { passive: true });
+  updateProgress();
+</script>
+<style>
+  .reading-progress { position: fixed; z-index: 60; inset: 0 0 auto; height: 3px; pointer-events: none; }
+  .reading-progress span { display: block; height: 100%; background: var(--accent-gradient); transform: scaleX(0); transform-origin: left; }
+  .article { background: var(--surface); color: var(--ink); }
+  .article-inner { width: min(100% - 40px, 850px); margin: auto; }
+  .article-hero { position: relative; overflow: hidden; padding: 140px 0 52px; background: radial-gradient(circle at 10% 15%, rgba(47,111,174,.12), transparent 30rem), radial-gradient(circle at 90% 70%, rgba(43,138,126,.13), transparent 26rem), linear-gradient(135deg, #f4f8ff, #fff 55%, #eef6f3); }
+  .article-hero::before { content: ''; position: absolute; width: 320px; height: 320px; right: -160px; top: 95px; border: 1px solid rgba(43,138,126,.18); border-radius: 50%; box-shadow: 0 0 0 45px rgba(43,138,126,.035), 0 0 0 90px rgba(47,111,174,.025); pointer-events: none; }
+  .article-hero .article-inner { position: relative; }
+  h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.05; margin: 28px 0 36px; }
+  .featured { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 24px 64px rgba(7,21,37,.18); }
+  .article-content { padding: 25px 0 96px; }
+  .back { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 17px; border: 1px solid rgba(43,138,126,.25); border-radius: 999px; background: #fff; color: var(--green-2); font-weight: 800; box-shadow: 0 8px 24px rgba(7,21,37,.06); }
+  .back:hover, .back:focus-visible { transform: translateX(-4px); border-color: var(--teal); box-shadow: 0 12px 30px rgba(7,21,37,.12); }
+  .article-body { overflow-wrap: anywhere; line-height: 1.85; }
+  .article-body :global(h2) { position: relative; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.15; margin: 50px 0 20px; padding-top: 26px; }
+  .article-body :global(h2)::before { content: ''; position: absolute; top: 0; left: 0; width: 82px; height: 3px; border-radius: 4px; background: var(--accent-gradient); transform-origin: left; transition: transform .6s var(--ease-premium); }
+  .article-body :global(h2.is-visible)::before { transform: scaleX(1.25); }
+  .article-body :global(h3) { font-size: 1.55rem; line-height: 1.25; margin: 34px 0 14px; color: var(--green-2); }
+  .article-body :global(p), .article-body :global(ul) { margin: 0 0 22px; }
+  .article-body :global(ul) { padding-left: 24px; }
+  .article-body :global(li) { padding-left: 5px; margin-bottom: 8px; }
+  .article-body :global(li)::marker { color: var(--teal); }
+  .article-body :global(a) { color: #125f79; text-decoration: underline; text-underline-offset: 3px; }
+  .article-body :global(.table-wrap) { overflow-x: auto; margin: 28px 0; border: 1px solid var(--line); border-radius: 14px; }
+  .article-body :global(table) { width: 100%; min-width: 560px; border-collapse: collapse; }
+  .article-body :global(th), .article-body :global(td) { padding: 14px; border: 1px solid #dbe5e9; text-align: left; vertical-align: top; }
+  .article-body :global(th) { background: #e9f3f1; color: var(--green-2); }
+  @media (max-width: 520px) { .article-hero { padding: 120px 0 36px; } .article-content { padding: 15px 0 65px; } }
+  @media (prefers-reduced-motion: reduce) { .article-body :global(h2)::before { transition: none; } .back:hover, .back:focus-visible { transform: none; } }
+</style>

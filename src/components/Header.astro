@@ -1,6 +1,14 @@
 ---
 import { responsiveImage } from '@/data/images';
 import { services, navLinks, servicePath, subServicePath } from '@/data/services';
+const moreLinks = [
+  { href: '/about/', label: 'About' },
+  { href: '/projects/', label: 'Projects' },
+  { href: '/service-areas/', label: 'Service Areas' },
+  { href: '/faq/', label: 'FAQ' },
+  { href: '/contact/', label: 'Contact' }
+];
+const isMoreActive = moreLinks.some(({ href }) => Astro.url.pathname.replace(/\/$/, '') === href.replace(/\/$/, ''));
 ---
 
 <header class="site-header">
@@ -10,7 +18,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       <span class="brand-text">Pro Surface Works</span>
     </a>
     <nav class="desktop-nav" aria-label="Primary navigation">
-      {navLinks.map((link) => (
+      {navLinks.filter((link) => link.label !== 'About').map((link) => (
         link.label === 'Services' ? (
           <div class="nav-service" data-services-menu>
             <button class="services-trigger" type="button" data-services-toggle aria-expanded="false" aria-controls="services-mega">
@@ -40,6 +48,12 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
           <a href={link.href} data-close-services>{link.label}</a>
         )
       ))}
+      <div class="nav-more" data-more-menu>
+        <button class="more-trigger" type="button" data-more-toggle aria-expanded="false" aria-controls="more-menu" aria-current={isMoreActive ? 'page' : undefined}>More <span class="chevron" aria-hidden="true"></span></button>
+        <div class="more-dropdown" id="more-menu">
+          {moreLinks.map((link) => <a href={link.href} aria-current={Astro.url.pathname.replace(/\/$/, '') === link.href.replace(/\/$/, '') ? 'page' : undefined}>{link.label}</a>)}
+        </div>
+      </div>
     </nav>
     <div class="nav-actions">
       <a class="call-link" href="tel:+6585979456" aria-label="Call Pro Surface Works">
@@ -53,32 +67,39 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       <span></span><span></span>
     </button>
   </div>
-  <div class="mobile-panel">
+  <div class="mobile-panel" id="mobile-navigation">
     <a href="/">Home</a>
     <div class="mobile-services-wrap">
-      <button class="mobile-services-toggle" type="button" data-mobile-services-toggle aria-expanded="false">
+      <button class="mobile-services-toggle" type="button" data-mobile-services-toggle aria-expanded="false" aria-controls="mobile-services-list">
         <span>Services</span>
         <span class="chevron" aria-hidden="true">⌄</span>
       </button>
-      <div class="mobile-services">
+      <div class="mobile-services" id="mobile-services-list" inert><div class="mobile-services-content">
         {services.map((service) => (
           <div class="mobile-service">
-            <button type="button" class="mobile-service-toggle" aria-expanded="false">
+            <button type="button" class="mobile-service-toggle" aria-expanded="false" aria-controls={`mobile-service-${service.slug}`}>
               <span>{service.title}</span>
               <span class="mobile-service-chevron" aria-hidden="true"></span>
             </button>
-            <div>
+            <div class="mobile-service-content" id={`mobile-service-${service.slug}`} inert><div>
               <a href={servicePath(service)}>Overview</a>
               {service.subServices.map((sub) => (
                 <a href={subServicePath(service, sub)}>{sub.title}</a>
               ))}
-            </div>
+            </div></div>
           </div>
         ))}
-      </div>
+      </div></div>
     </div>
-    <a href="/about/">About</a>
     <a href="/blog/">Blog</a>
+    <div class="mobile-services-wrap mobile-more-wrap">
+      <button class="mobile-services-toggle" type="button" data-mobile-more-toggle aria-expanded="false" aria-controls="mobile-more-menu" aria-current={isMoreActive ? 'page' : undefined}>
+        <span>More</span><span class="chevron" aria-hidden="true"></span>
+      </button>
+      <div class="mobile-services mobile-more" id="mobile-more-menu" inert><div class="mobile-services-content">
+        {moreLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+      </div></div>
+    </div>
     <a class="quote-link mobile" href="/contact/">Get a Quote</a>
   </div>
 </header>
@@ -96,6 +117,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
 
   .site-header.is-scrolled,
   .site-header.services-open,
+  .site-header:has(.nav-more.is-open),
   body.menu-open .site-header {
     color: var(--white);
     background: rgba(7, 21, 37, 0.94);
@@ -199,6 +221,15 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
     gap: 10px;
     justify-self: end;
   }
+
+  .nav-more { position: relative; }
+  .more-trigger { display: inline-flex; align-items: center; gap: 8px; padding: 25px 2px; border: 0; background: transparent; color: inherit; font-weight: 800; cursor: pointer; transition: color 180ms ease; }
+  .more-trigger:hover, .more-trigger:focus-visible, .more-trigger[aria-current="page"], .nav-more.is-open .more-trigger { color: var(--gold); }
+  .nav-more.is-open .chevron { transform: rotate(225deg); }
+  .more-dropdown { position: absolute; z-index: 60; top: 100%; left: 50%; width: 210px; padding: 9px; border: 1px solid rgba(191,240,255,.28); border-radius: 14px; background: linear-gradient(135deg, #143a66, #1e63b5 70%, #19c2d1); box-shadow: 0 26px 76px rgba(3,10,22,.38), inset 0 1px 0 rgba(255,255,255,.22); opacity: 0; visibility: hidden; pointer-events: none; transform: translate(-50%, -8px); transition: opacity 210ms ease, transform 210ms var(--ease-premium), visibility 210ms; }
+  .nav-more.is-open .more-dropdown { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); }
+  .more-dropdown a { display: block; padding: 11px 12px; border-radius: 8px; color: #fff; }
+  .more-dropdown a:hover, .more-dropdown a:focus-visible, .more-dropdown a[aria-current="page"] { color: #fff; background: rgba(219,250,255,.18); transform: translateX(2px); }
 
   .services-trigger {
     display: inline-flex;
@@ -566,6 +597,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
   }
 
   @media (max-width: 1080px) {
+    :global(body.menu-open) { overflow: hidden; }
     .nav-wrap {
       display: flex;
       justify-content: space-between;
@@ -641,10 +673,14 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       position: fixed;
       inset: 78px 0 auto 0;
       max-height: calc(100vh - 78px);
+      max-height: calc(100dvh - 78px);
       display: grid;
       gap: 10px;
-      overflow: auto;
-      padding: 18px 20px 30px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+      padding: 18px 20px calc(30px + env(safe-area-inset-bottom, 0px));
       color: var(--white);
       background:
         linear-gradient(115deg, rgba(255, 255, 255, 0.12), transparent 28%, rgba(255, 255, 255, 0.08) 58%, transparent 76%),
@@ -779,19 +815,20 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
 
     .mobile-services {
       display: grid;
-      max-height: 0;
-      overflow: hidden;
-      padding: 0 8px;
+      grid-template-rows: 0fr;
       opacity: 0;
-      transition: max-height 260ms ease, opacity 200ms ease, padding 220ms ease;
+      transition: grid-template-rows 260ms ease, opacity 200ms ease;
     }
 
     .mobile-services-wrap.is-open .mobile-services {
-      max-height: 75vh;
-      gap: 6px;
-      padding: 4px 8px 10px;
+      grid-template-rows: 1fr;
       opacity: 1;
     }
+    .mobile-services-content { min-height: 0; overflow: hidden; }
+    .mobile-services-wrap.is-open .mobile-services-content { padding: 4px 8px 10px; }
+
+    .mobile-more a { display: block; min-height: 44px; padding: 12px; border-radius: 8px; color: rgba(248,252,255,.96); font-weight: 780; }
+    .mobile-more a:hover, .mobile-more a:focus-visible { background: rgba(219,250,255,.13); }
 
     .mobile-services-toggle {
       gap: 8px;
@@ -849,23 +886,22 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       transform: rotate(225deg);
     }
 
-    .mobile-service div {
+    .mobile-service-content {
       display: grid;
-      max-height: 0;
-      overflow: hidden;
-      padding-left: 12px;
+      grid-template-rows: 0fr;
       opacity: 0;
-      transition: max-height 240ms ease, opacity 200ms ease, padding 220ms ease;
+      transition: grid-template-rows 240ms ease, opacity 200ms ease;
     }
 
-    .mobile-service.is-open div {
-      max-height: 420px;
-      padding: 6px 0 10px 16px;
+    .mobile-service.is-open .mobile-service-content {
+      grid-template-rows: 1fr;
       opacity: 1;
     }
+    .mobile-service-content > div { min-height: 0; overflow: hidden; }
+    .mobile-service.is-open .mobile-service-content > div { padding: 6px 0 10px 16px; }
 
-    .mobile-service div a {
-      min-height: 42px;
+    .mobile-service-content a {
+      min-height: 44px;
       display: flex;
       align-items: center;
       width: 100%;
@@ -879,7 +915,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
       transition: color 180ms ease, background 180ms ease, transform 180ms ease;
     }
 
-    .mobile-service div a:hover {
+    .mobile-service-content a:hover {
       color: var(--white);
       border-color: rgba(191, 240, 255, 0.18);
       background: rgba(219, 250, 255, 0.13);
@@ -931,6 +967,10 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
     }
   }
 
+  @media (prefers-reduced-motion: reduce) {
+    .mobile-services, .mobile-service-content { transition: none; }
+  }
+
   @media (max-width: 520px) {
     .nav-wrap {
       width: calc(100% - 28px);
@@ -962,8 +1002,40 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
     .mobile-panel {
       inset: 72px 0 auto 0;
       max-height: calc(100vh - 72px);
-      padding: 14px 14px 24px;
+      max-height: calc(100dvh - 72px);
+      padding: 14px 14px calc(24px + env(safe-area-inset-bottom, 0px));
     }
   }
 </style>
+
+<script>
+  const more = document.querySelector<HTMLElement>('[data-more-menu]');
+  const toggle = document.querySelector<HTMLButtonElement>('[data-more-toggle]');
+  const mobileToggle = document.querySelector<HTMLButtonElement>('[data-mobile-more-toggle]');
+  const mobileWrap = document.querySelector<HTMLElement>('.mobile-more-wrap');
+  const mobileMenu = document.querySelector<HTMLElement>('#mobile-more-menu');
+  const hover = window.matchMedia('(hover: hover) and (pointer: fine)');
+  let timer: number | undefined;
+  const setMore = (open: boolean) => {
+    window.clearTimeout(timer);
+    more?.classList.toggle('is-open', open);
+    toggle?.setAttribute('aria-expanded', String(open));
+  };
+  const closeSoon = () => { window.clearTimeout(timer); timer = window.setTimeout(() => setMore(false), 180); };
+  toggle?.addEventListener('click', () => setMore(!more?.classList.contains('is-open')));
+  more?.addEventListener('pointerenter', (event) => { if (hover.matches && event.pointerType === 'mouse') setMore(true); });
+  more?.addEventListener('pointerleave', (event) => { if (hover.matches && event.pointerType === 'mouse') closeSoon(); });
+  more?.addEventListener('focusout', (event) => { if (!more.contains(event.relatedTarget as Node | null)) closeSoon(); });
+  more?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMore(false)));
+  document.addEventListener('click', (event) => { if (!more?.contains(event.target as Node)) setMore(false); });
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') { setMore(false); if (mobileToggle?.getAttribute('aria-expanded') === 'true') setMobileMore(false); } });
+  const setMobileMore = (open: boolean) => {
+    mobileWrap?.classList.toggle('is-open', open);
+    mobileToggle?.setAttribute('aria-expanded', String(open));
+    if (mobileMenu) mobileMenu.inert = !open;
+  };
+  mobileToggle?.addEventListener('click', () => setMobileMore(mobileToggle.getAttribute('aria-expanded') !== 'true'));
+  document.querySelectorAll('.mobile-panel a, [data-menu-toggle]').forEach((element) => element.addEventListener('click', () => setMobileMore(false)));
+  hover.addEventListener?.('change', () => setMore(false));
+</script>
 
