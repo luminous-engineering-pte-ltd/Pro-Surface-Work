@@ -1,1707 +1,1867 @@
 {
-  "/images\\about\\pro-surface-works-van.png": {
-    "src": "/optimized\\images\\about\\pro-surface-works-van-1448-0bedd4f1511f.webp",
+  "/images/about/pro-surface-works-van.png": {
+    "src": "/optimized/images/about/pro-surface-works-van-1448-0bedd4f1511f.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\about\\pro-surface-works-van-480-0bedd4f1511f.webp",
+        "src": "/optimized/images/about/pro-surface-works-van-480-0bedd4f1511f.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\about\\pro-surface-works-van-960-0bedd4f1511f.webp",
+        "src": "/optimized/images/about/pro-surface-works-van-960-0bedd4f1511f.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\about\\pro-surface-works-van-1448-0bedd4f1511f.webp",
+        "src": "/optimized/images/about/pro-surface-works-van-1448-0bedd4f1511f.webp",
         "width": 1448
       }
     ]
   },
-  "/images\\blog\\Marble Floor Polishing Guide.jpg": {
-    "src": "/optimized\\images\\blog\\Marble Floor Polishing Guide-1672-73e862dc35a8.webp",
+  "/images/blog/Marble Floor Polishing Guide.jpg": {
+    "src": "/optimized/images/blog/Marble Floor Polishing Guide-1672-73e862dc35a8.webp",
     "width": 1672,
     "height": 941,
     "candidates": [
       {
-        "src": "/optimized\\images\\blog\\Marble Floor Polishing Guide-480-73e862dc35a8.webp",
+        "src": "/optimized/images/blog/Marble Floor Polishing Guide-480-73e862dc35a8.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Floor Polishing Guide-960-73e862dc35a8.webp",
+        "src": "/optimized/images/blog/Marble Floor Polishing Guide-960-73e862dc35a8.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Floor Polishing Guide-1600-73e862dc35a8.webp",
+        "src": "/optimized/images/blog/Marble Floor Polishing Guide-1600-73e862dc35a8.webp",
         "width": 1600
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Floor Polishing Guide-1672-73e862dc35a8.webp",
+        "src": "/optimized/images/blog/Marble Floor Polishing Guide-1672-73e862dc35a8.webp",
         "width": 1672
       }
     ]
   },
-  "/images\\blog\\Marble Polishing vs Restoration_ Key Differences.jpg": {
-    "src": "/optimized\\images\\blog\\Marble Polishing vs Restoration_ Key Differences-1672-2a8dc73b570b.webp",
+  "/images/blog/Marble Polishing vs Restoration_ Key Differences.jpg": {
+    "src": "/optimized/images/blog/Marble Polishing vs Restoration_ Key Differences-1672-2a8dc73b570b.webp",
     "width": 1672,
     "height": 941,
     "candidates": [
       {
-        "src": "/optimized\\images\\blog\\Marble Polishing vs Restoration_ Key Differences-480-2a8dc73b570b.webp",
+        "src": "/optimized/images/blog/Marble Polishing vs Restoration_ Key Differences-480-2a8dc73b570b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Polishing vs Restoration_ Key Differences-960-2a8dc73b570b.webp",
+        "src": "/optimized/images/blog/Marble Polishing vs Restoration_ Key Differences-960-2a8dc73b570b.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Polishing vs Restoration_ Key Differences-1600-2a8dc73b570b.webp",
+        "src": "/optimized/images/blog/Marble Polishing vs Restoration_ Key Differences-1600-2a8dc73b570b.webp",
         "width": 1600
       },
       {
-        "src": "/optimized\\images\\blog\\Marble Polishing vs Restoration_ Key Differences-1672-2a8dc73b570b.webp",
+        "src": "/optimized/images/blog/Marble Polishing vs Restoration_ Key Differences-1672-2a8dc73b570b.webp",
         "width": 1672
       }
     ]
   },
-  "/images\\home-banner.jpeg": {
-    "src": "/optimized\\images\\home-banner-1536-24a4ebf893ff.webp",
+  "/images/home-banner.jpeg": {
+    "src": "/optimized/images/home-banner-1536-24a4ebf893ff.webp",
     "width": 1536,
     "height": 1024,
     "candidates": [
       {
-        "src": "/optimized\\images\\home-banner-480-24a4ebf893ff.webp",
+        "src": "/optimized/images/home-banner-480-24a4ebf893ff.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\home-banner-960-24a4ebf893ff.webp",
+        "src": "/optimized/images/home-banner-960-24a4ebf893ff.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\home-banner-1536-24a4ebf893ff.webp",
+        "src": "/optimized/images/home-banner-1536-24a4ebf893ff.webp",
         "width": 1536
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/home-banner-hero-avif60-1536-24a4ebf893ff.avif",
+      "type": "image/avif"
+    },
+    "mobileHero": {
+      "src": "/optimized/images/home-banner-mobile-pos64-avif60-1024-24a4ebf893ff.avif",
+      "type": "image/avif"
+    }
   },
-  "/images\\recent-works\\general-floor-care\\bright-finished-condo-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\bright-finished-condo-floor-719-c1981f0efccc.webp",
+  "/images/recent-works/general-floor-care/bright-finished-condo-floor.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/bright-finished-condo-floor-719-c1981f0efccc.webp",
     "width": 719,
     "height": 523,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\bright-finished-condo-floor-480-c1981f0efccc.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/bright-finished-condo-floor-480-c1981f0efccc.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\bright-finished-condo-floor-719-c1981f0efccc.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/bright-finished-condo-floor-719-c1981f0efccc.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\floor-refinishing-machine-work.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\floor-refinishing-machine-work-1600-6d70f77877d0.webp",
+  "/images/recent-works/general-floor-care/floor-refinishing-machine-work.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/floor-refinishing-machine-work-1600-6d70f77877d0.webp",
     "width": 1600,
     "height": 1200,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\floor-refinishing-machine-work-480-6d70f77877d0.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/floor-refinishing-machine-work-480-6d70f77877d0.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\floor-refinishing-machine-work-960-6d70f77877d0.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/floor-refinishing-machine-work-960-6d70f77877d0.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\floor-refinishing-machine-work-1600-6d70f77877d0.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/floor-refinishing-machine-work-1600-6d70f77877d0.webp",
         "width": 1600
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\gloss-finished-balcony-room-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\gloss-finished-balcony-room-floor-719-2b9d0662a5cd.webp",
+  "/images/recent-works/general-floor-care/gloss-finished-balcony-room-floor.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/gloss-finished-balcony-room-floor-719-2b9d0662a5cd.webp",
     "width": 719,
     "height": 521,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\gloss-finished-balcony-room-floor-480-2b9d0662a5cd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/gloss-finished-balcony-room-floor-480-2b9d0662a5cd.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\gloss-finished-balcony-room-floor-719-2b9d0662a5cd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/gloss-finished-balcony-room-floor-719-2b9d0662a5cd.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\machine-buffing-commercial-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\machine-buffing-commercial-floor-1084-aff5281c1edd.webp",
+  "/images/recent-works/general-floor-care/machine-buffing-commercial-floor.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/machine-buffing-commercial-floor-1084-aff5281c1edd.webp",
     "width": 1084,
     "height": 1451,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\machine-buffing-commercial-floor-480-aff5281c1edd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/machine-buffing-commercial-floor-480-aff5281c1edd.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\machine-buffing-commercial-floor-960-aff5281c1edd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/machine-buffing-commercial-floor-960-aff5281c1edd.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\machine-buffing-commercial-floor-1084-aff5281c1edd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/machine-buffing-commercial-floor-1084-aff5281c1edd.webp",
         "width": 1084
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\polished-hallway-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-hallway-floor-900-1594fa84fbeb.webp",
+  "/images/recent-works/general-floor-care/polished-hallway-floor.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/polished-hallway-floor-900-1594fa84fbeb.webp",
     "width": 900,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-hallway-floor-480-1594fa84fbeb.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/polished-hallway-floor-480-1594fa84fbeb.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-hallway-floor-900-1594fa84fbeb.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/polished-hallway-floor-900-1594fa84fbeb.webp",
         "width": 900
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\polished-residential-floor-1.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-residential-floor-1-719-b91279b98054.webp",
+  "/images/recent-works/general-floor-care/polished-residential-floor-1.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/polished-residential-floor-1-719-b91279b98054.webp",
     "width": 719,
     "height": 947,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-residential-floor-1-480-b91279b98054.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/polished-residential-floor-1-480-b91279b98054.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\polished-residential-floor-1-719-b91279b98054.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/polished-residential-floor-1-719-b91279b98054.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\restored-living-room-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\restored-living-room-floor-1600-2f6ccd0935dd.webp",
+  "/images/recent-works/general-floor-care/restored-living-room-floor.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/restored-living-room-floor-1600-2f6ccd0935dd.webp",
     "width": 1600,
     "height": 900,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\restored-living-room-floor-480-2f6ccd0935dd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/restored-living-room-floor-480-2f6ccd0935dd.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\restored-living-room-floor-960-2f6ccd0935dd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/restored-living-room-floor-960-2f6ccd0935dd.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\restored-living-room-floor-1600-2f6ccd0935dd.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/restored-living-room-floor-1600-2f6ccd0935dd.webp",
         "width": 1600
       }
     ]
   },
-  "/images\\recent-works\\general-floor-care\\surface-cleaning-machine-work.jpg": {
-    "src": "/optimized\\images\\recent-works\\general-floor-care\\surface-cleaning-machine-work-1254-1c0483fb7d53.webp",
+  "/images/recent-works/general-floor-care/surface-cleaning-machine-work.jpg": {
+    "src": "/optimized/images/recent-works/general-floor-care/surface-cleaning-machine-work-1254-1c0483fb7d53.webp",
     "width": 1254,
     "height": 1254,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\surface-cleaning-machine-work-480-1c0483fb7d53.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/surface-cleaning-machine-work-480-1c0483fb7d53.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\surface-cleaning-machine-work-960-1c0483fb7d53.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/surface-cleaning-machine-work-960-1c0483fb7d53.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\general-floor-care\\surface-cleaning-machine-work-1254-1c0483fb7d53.webp",
+        "src": "/optimized/images/recent-works/general-floor-care/surface-cleaning-machine-work-1254-1c0483fb7d53.webp",
         "width": 1254
       }
     ]
   },
-  "/images\\recent-works\\grouting\\bathroom-tile-regrouting-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\bathroom-tile-regrouting-finish-720-2d808fc2b1c2.webp",
+  "/images/recent-works/grouting/bathroom-tile-regrouting-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/bathroom-tile-regrouting-finish-720-2d808fc2b1c2.webp",
     "width": 720,
     "height": 944,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\bathroom-tile-regrouting-finish-480-2d808fc2b1c2.webp",
+        "src": "/optimized/images/recent-works/grouting/bathroom-tile-regrouting-finish-480-2d808fc2b1c2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\bathroom-tile-regrouting-finish-720-2d808fc2b1c2.webp",
+        "src": "/optimized/images/recent-works/grouting/bathroom-tile-regrouting-finish-720-2d808fc2b1c2.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\completed-tile-regrouting-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\completed-tile-regrouting-floor-719-53e45d1ad550.webp",
+  "/images/recent-works/grouting/completed-tile-regrouting-floor.jpg": {
+    "src": "/optimized/images/recent-works/grouting/completed-tile-regrouting-floor-719-53e45d1ad550.webp",
     "width": 719,
     "height": 942,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\completed-tile-regrouting-floor-480-53e45d1ad550.webp",
+        "src": "/optimized/images/recent-works/grouting/completed-tile-regrouting-floor-480-53e45d1ad550.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\completed-tile-regrouting-floor-719-53e45d1ad550.webp",
+        "src": "/optimized/images/recent-works/grouting/completed-tile-regrouting-floor-719-53e45d1ad550.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\epoxy-grout-final-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grout-final-finish-720-8de62320160c.webp",
+  "/images/recent-works/grouting/epoxy-grout-final-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/epoxy-grout-final-finish-720-8de62320160c.webp",
     "width": 720,
     "height": 964,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grout-final-finish-480-8de62320160c.webp",
+        "src": "/optimized/images/recent-works/grouting/epoxy-grout-final-finish-480-8de62320160c.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grout-final-finish-720-8de62320160c.webp",
+        "src": "/optimized/images/recent-works/grouting/epoxy-grout-final-finish-720-8de62320160c.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\epoxy-grouting-room-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grouting-room-finish-719-57d714c0c9e6.webp",
+  "/images/recent-works/grouting/epoxy-grouting-room-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/epoxy-grouting-room-finish-719-57d714c0c9e6.webp",
     "width": 719,
     "height": 935,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grouting-room-finish-480-57d714c0c9e6.webp",
+        "src": "/optimized/images/recent-works/grouting/epoxy-grouting-room-finish-480-57d714c0c9e6.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\epoxy-grouting-room-finish-719-57d714c0c9e6.webp",
+        "src": "/optimized/images/recent-works/grouting/epoxy-grouting-room-finish-719-57d714c0c9e6.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\floor-joint-machine-cleaning.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\floor-joint-machine-cleaning-719-d8b0df2cf2d8.webp",
+  "/images/recent-works/grouting/floor-joint-machine-cleaning.jpg": {
+    "src": "/optimized/images/recent-works/grouting/floor-joint-machine-cleaning-719-d8b0df2cf2d8.webp",
     "width": 719,
     "height": 942,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\floor-joint-machine-cleaning-480-d8b0df2cf2d8.webp",
+        "src": "/optimized/images/recent-works/grouting/floor-joint-machine-cleaning-480-d8b0df2cf2d8.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\floor-joint-machine-cleaning-719-d8b0df2cf2d8.webp",
+        "src": "/optimized/images/recent-works/grouting/floor-joint-machine-cleaning-719-d8b0df2cf2d8.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\gloss-tile-grout-finish-alt.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-alt-720-3ce2394e3209.webp",
+  "/images/recent-works/grouting/gloss-tile-grout-finish-alt.jpg": {
+    "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-alt-720-3ce2394e3209.webp",
     "width": 720,
     "height": 916,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-alt-480-3ce2394e3209.webp",
+        "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-alt-480-3ce2394e3209.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-alt-720-3ce2394e3209.webp",
+        "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-alt-720-3ce2394e3209.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\gloss-tile-grout-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-720-3ce2394e3209.webp",
+  "/images/recent-works/grouting/gloss-tile-grout-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-720-3ce2394e3209.webp",
     "width": 720,
     "height": 916,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-480-3ce2394e3209.webp",
+        "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-480-3ce2394e3209.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\gloss-tile-grout-finish-720-3ce2394e3209.webp",
+        "src": "/optimized/images/recent-works/grouting/gloss-tile-grout-finish-720-3ce2394e3209.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\homogeneous-tile-regrouting-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\homogeneous-tile-regrouting-finish-720-9a65cd9c4912.webp",
+  "/images/recent-works/grouting/homogeneous-tile-regrouting-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/homogeneous-tile-regrouting-finish-720-9a65cd9c4912.webp",
     "width": 720,
     "height": 871,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\homogeneous-tile-regrouting-finish-480-9a65cd9c4912.webp",
+        "src": "/optimized/images/recent-works/grouting/homogeneous-tile-regrouting-finish-480-9a65cd9c4912.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\homogeneous-tile-regrouting-finish-720-9a65cd9c4912.webp",
+        "src": "/optimized/images/recent-works/grouting/homogeneous-tile-regrouting-finish-720-9a65cd9c4912.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\kitchen-tile-regrouting-application.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\kitchen-tile-regrouting-application-720-af4dd4f55886.webp",
+  "/images/recent-works/grouting/kitchen-tile-regrouting-application.jpg": {
+    "src": "/optimized/images/recent-works/grouting/kitchen-tile-regrouting-application-720-af4dd4f55886.webp",
     "width": 720,
     "height": 883,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\kitchen-tile-regrouting-application-480-af4dd4f55886.webp",
+        "src": "/optimized/images/recent-works/grouting/kitchen-tile-regrouting-application-480-af4dd4f55886.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\kitchen-tile-regrouting-application-720-af4dd4f55886.webp",
+        "src": "/optimized/images/recent-works/grouting/kitchen-tile-regrouting-application-720-af4dd4f55886.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\marble-gum-grout-machine-work.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-machine-work-899-72a639921bf0.webp",
+  "/images/recent-works/grouting/marble-gum-grout-machine-work.jpg": {
+    "src": "/optimized/images/recent-works/grouting/marble-gum-grout-machine-work-899-72a639921bf0.webp",
     "width": 899,
     "height": 1599,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-machine-work-480-72a639921bf0.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-gum-grout-machine-work-480-72a639921bf0.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-machine-work-899-72a639921bf0.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-gum-grout-machine-work-899-72a639921bf0.webp",
         "width": 899
       }
     ]
   },
-  "/images\\recent-works\\grouting\\marble-gum-grout-room-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-room-finish-1080-4cbd28e342c0.webp",
+  "/images/recent-works/grouting/marble-gum-grout-room-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/marble-gum-grout-room-finish-1080-4cbd28e342c0.webp",
     "width": 1080,
     "height": 1299,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-room-finish-480-4cbd28e342c0.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-gum-grout-room-finish-480-4cbd28e342c0.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-room-finish-960-4cbd28e342c0.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-gum-grout-room-finish-960-4cbd28e342c0.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-gum-grout-room-finish-1080-4cbd28e342c0.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-gum-grout-room-finish-1080-4cbd28e342c0.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\grouting\\marble-joint-regrouting-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\marble-joint-regrouting-finish-1080-850165e9aaee.webp",
+  "/images/recent-works/grouting/marble-joint-regrouting-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/marble-joint-regrouting-finish-1080-850165e9aaee.webp",
     "width": 1080,
     "height": 788,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-joint-regrouting-finish-480-850165e9aaee.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-joint-regrouting-finish-480-850165e9aaee.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-joint-regrouting-finish-960-850165e9aaee.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-joint-regrouting-finish-960-850165e9aaee.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\marble-joint-regrouting-finish-1080-850165e9aaee.webp",
+        "src": "/optimized/images/recent-works/grouting/marble-joint-regrouting-finish-1080-850165e9aaee.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\grouting\\old-grout-removal-preparation.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\old-grout-removal-preparation-719-b7ab0d6c885c.webp",
+  "/images/recent-works/grouting/old-grout-removal-preparation.jpg": {
+    "src": "/optimized/images/recent-works/grouting/old-grout-removal-preparation-719-b7ab0d6c885c.webp",
     "width": 719,
     "height": 518,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\old-grout-removal-preparation-480-b7ab0d6c885c.webp",
+        "src": "/optimized/images/recent-works/grouting/old-grout-removal-preparation-480-b7ab0d6c885c.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\old-grout-removal-preparation-719-b7ab0d6c885c.webp",
+        "src": "/optimized/images/recent-works/grouting/old-grout-removal-preparation-719-b7ab0d6c885c.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\porcelain-tile-grouting-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\porcelain-tile-grouting-finish-719-cc38ebec96ff.webp",
+  "/images/recent-works/grouting/porcelain-tile-grouting-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/porcelain-tile-grouting-finish-719-cc38ebec96ff.webp",
     "width": 719,
     "height": 926,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\porcelain-tile-grouting-finish-480-cc38ebec96ff.webp",
+        "src": "/optimized/images/recent-works/grouting/porcelain-tile-grouting-finish-480-cc38ebec96ff.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\porcelain-tile-grouting-finish-719-cc38ebec96ff.webp",
+        "src": "/optimized/images/recent-works/grouting/porcelain-tile-grouting-finish-719-cc38ebec96ff.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\shower-floor-regrouting-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\shower-floor-regrouting-finish-720-d41f6b825903.webp",
+  "/images/recent-works/grouting/shower-floor-regrouting-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/shower-floor-regrouting-finish-720-d41f6b825903.webp",
     "width": 720,
     "height": 1106,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\shower-floor-regrouting-finish-480-d41f6b825903.webp",
+        "src": "/optimized/images/recent-works/grouting/shower-floor-regrouting-finish-480-d41f6b825903.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\shower-floor-regrouting-finish-720-d41f6b825903.webp",
+        "src": "/optimized/images/recent-works/grouting/shower-floor-regrouting-finish-720-d41f6b825903.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\tile-floor-regrouting-complete.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\tile-floor-regrouting-complete-1080-8b406d9cb279.webp",
+  "/images/recent-works/grouting/tile-floor-regrouting-complete.jpg": {
+    "src": "/optimized/images/recent-works/grouting/tile-floor-regrouting-complete-1080-8b406d9cb279.webp",
     "width": 1080,
     "height": 786,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-floor-regrouting-complete-480-8b406d9cb279.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-floor-regrouting-complete-480-8b406d9cb279.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-floor-regrouting-complete-960-8b406d9cb279.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-floor-regrouting-complete-960-8b406d9cb279.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-floor-regrouting-complete-1080-8b406d9cb279.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-floor-regrouting-complete-1080-8b406d9cb279.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\grouting\\tile-grout-touch-up-work.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\tile-grout-touch-up-work-720-f1e71b74ea59.webp",
+  "/images/recent-works/grouting/tile-grout-touch-up-work.jpg": {
+    "src": "/optimized/images/recent-works/grouting/tile-grout-touch-up-work-720-f1e71b74ea59.webp",
     "width": 720,
     "height": 952,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-grout-touch-up-work-480-f1e71b74ea59.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-grout-touch-up-work-480-f1e71b74ea59.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-grout-touch-up-work-720-f1e71b74ea59.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-grout-touch-up-work-720-f1e71b74ea59.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\grouting\\tile-joint-cleaning-in-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\tile-joint-cleaning-in-progress-719-0cab0c48e4a6.webp",
+  "/images/recent-works/grouting/tile-joint-cleaning-in-progress.jpg": {
+    "src": "/optimized/images/recent-works/grouting/tile-joint-cleaning-in-progress-719-0cab0c48e4a6.webp",
     "width": 719,
     "height": 1163,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-joint-cleaning-in-progress-480-0cab0c48e4a6.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-joint-cleaning-in-progress-480-0cab0c48e4a6.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\tile-joint-cleaning-in-progress-719-0cab0c48e4a6.webp",
+        "src": "/optimized/images/recent-works/grouting/tile-joint-cleaning-in-progress-719-0cab0c48e4a6.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\grouting\\waterproof-epoxy-grout-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\grouting\\waterproof-epoxy-grout-finish-720-45b6b667a99d.webp",
+  "/images/recent-works/grouting/waterproof-epoxy-grout-finish.jpg": {
+    "src": "/optimized/images/recent-works/grouting/waterproof-epoxy-grout-finish-720-45b6b667a99d.webp",
     "width": 720,
     "height": 916,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\waterproof-epoxy-grout-finish-480-45b6b667a99d.webp",
+        "src": "/optimized/images/recent-works/grouting/waterproof-epoxy-grout-finish-480-45b6b667a99d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\grouting\\waterproof-epoxy-grout-finish-720-45b6b667a99d.webp",
+        "src": "/optimized/images/recent-works/grouting/waterproof-epoxy-grout-finish-720-45b6b667a99d.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\compact-vanity-top-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\compact-vanity-top-polish-963-3f674ecb2c14.webp",
+  "/images/recent-works/marble-stone-care/compact-vanity-top-polish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/compact-vanity-top-polish-963-3f674ecb2c14.webp",
     "width": 963,
     "height": 1280,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\compact-vanity-top-polish-480-3f674ecb2c14.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/compact-vanity-top-polish-480-3f674ecb2c14.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\compact-vanity-top-polish-960-3f674ecb2c14.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/compact-vanity-top-polish-960-3f674ecb2c14.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\compact-vanity-top-polish-963-3f674ecb2c14.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/compact-vanity-top-polish-963-3f674ecb2c14.webp",
         "width": 963
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\completed-kitchen-top-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\completed-kitchen-top-polish-1204-b5942f160778.webp",
+  "/images/recent-works/marble-stone-care/completed-kitchen-top-polish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/completed-kitchen-top-polish-1204-b5942f160778.webp",
     "width": 1204,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\completed-kitchen-top-polish-480-b5942f160778.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/completed-kitchen-top-polish-480-b5942f160778.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\completed-kitchen-top-polish-960-b5942f160778.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/completed-kitchen-top-polish-960-b5942f160778.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\completed-kitchen-top-polish-1204-b5942f160778.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/completed-kitchen-top-polish-1204-b5942f160778.webp",
         "width": 1204
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\dull-marble-floor-restoration.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\dull-marble-floor-restoration-1080-787860bfc5e3.webp",
+  "/images/recent-works/marble-stone-care/dull-marble-floor-restoration.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/dull-marble-floor-restoration-1080-787860bfc5e3.webp",
     "width": 1080,
     "height": 810,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\dull-marble-floor-restoration-480-787860bfc5e3.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/dull-marble-floor-restoration-480-787860bfc5e3.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\dull-marble-floor-restoration-960-787860bfc5e3.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/dull-marble-floor-restoration-960-787860bfc5e3.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\dull-marble-floor-restoration-1080-787860bfc5e3.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/dull-marble-floor-restoration-1080-787860bfc5e3.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\high-gloss-marble-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\high-gloss-marble-floor-720-c4eb04045cb2.webp",
+  "/images/recent-works/marble-stone-care/high-gloss-marble-floor.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/high-gloss-marble-floor-720-c4eb04045cb2.webp",
     "width": 720,
     "height": 944,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\high-gloss-marble-floor-480-c4eb04045cb2.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/high-gloss-marble-floor-480-c4eb04045cb2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\high-gloss-marble-floor-720-c4eb04045cb2.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/high-gloss-marble-floor-720-c4eb04045cb2.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\kitchen-countertop-restored-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-countertop-restored-finish-1200-a8296908c767.webp",
+  "/images/recent-works/marble-stone-care/kitchen-countertop-restored-finish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/kitchen-countertop-restored-finish-1200-a8296908c767.webp",
     "width": 1200,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-countertop-restored-finish-480-a8296908c767.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/kitchen-countertop-restored-finish-480-a8296908c767.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-countertop-restored-finish-960-a8296908c767.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/kitchen-countertop-restored-finish-960-a8296908c767.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-countertop-restored-finish-1200-a8296908c767.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/kitchen-countertop-restored-finish-1200-a8296908c767.webp",
         "width": 1200
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\kitchen-stone-surface-refresh.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-stone-surface-refresh-720-03c474ca0cc5.webp",
+  "/images/recent-works/marble-stone-care/kitchen-stone-surface-refresh.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/kitchen-stone-surface-refresh-720-03c474ca0cc5.webp",
     "width": 720,
     "height": 399,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-stone-surface-refresh-480-03c474ca0cc5.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/kitchen-stone-surface-refresh-480-03c474ca0cc5.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\kitchen-stone-surface-refresh-720-03c474ca0cc5.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/kitchen-stone-surface-refresh-720-03c474ca0cc5.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\marble-hallway-polished-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-hallway-polished-finish-720-d8b35e9ce090.webp",
+  "/images/recent-works/marble-stone-care/marble-hallway-polished-finish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/marble-hallway-polished-finish-720-d8b35e9ce090.webp",
     "width": 720,
     "height": 550,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-hallway-polished-finish-480-d8b35e9ce090.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-hallway-polished-finish-480-d8b35e9ce090.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-hallway-polished-finish-720-d8b35e9ce090.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-hallway-polished-finish-720-d8b35e9ce090.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\marble-living-room-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-living-room-polish-720-f20d740e2189.webp",
+  "/images/recent-works/marble-stone-care/marble-living-room-polish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/marble-living-room-polish-720-f20d740e2189.webp",
     "width": 720,
     "height": 923,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-living-room-polish-480-f20d740e2189.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-living-room-polish-480-f20d740e2189.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-living-room-polish-720-f20d740e2189.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-living-room-polish-720-f20d740e2189.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\marble-machine-polishing.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-machine-polishing-1071-f1e030957c2d.webp",
+  "/images/recent-works/marble-stone-care/marble-machine-polishing.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/marble-machine-polishing-1071-f1e030957c2d.webp",
     "width": 1071,
     "height": 1280,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-machine-polishing-480-f1e030957c2d.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-machine-polishing-480-f1e030957c2d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-machine-polishing-960-f1e030957c2d.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-machine-polishing-960-f1e030957c2d.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\marble-machine-polishing-1071-f1e030957c2d.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/marble-machine-polishing-1071-f1e030957c2d.webp",
         "width": 1071
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\older-kitchen-countertop-restoration.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\older-kitchen-countertop-restoration-1080-8d5d74785084.webp",
+  "/images/recent-works/marble-stone-care/older-kitchen-countertop-restoration.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/older-kitchen-countertop-restoration-1080-8d5d74785084.webp",
     "width": 1080,
     "height": 789,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\older-kitchen-countertop-restoration-480-8d5d74785084.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/older-kitchen-countertop-restoration-480-8d5d74785084.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\older-kitchen-countertop-restoration-960-8d5d74785084.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/older-kitchen-countertop-restoration-960-8d5d74785084.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\older-kitchen-countertop-restoration-1080-8d5d74785084.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/older-kitchen-countertop-restoration-1080-8d5d74785084.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\stone-countertop-preparation.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-countertop-preparation-1204-fba204bbceff.webp",
+  "/images/recent-works/marble-stone-care/stone-countertop-preparation.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/stone-countertop-preparation-1204-fba204bbceff.webp",
     "width": 1204,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-countertop-preparation-480-fba204bbceff.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/stone-countertop-preparation-480-fba204bbceff.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-countertop-preparation-960-fba204bbceff.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/stone-countertop-preparation-960-fba204bbceff.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-countertop-preparation-1204-fba204bbceff.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/stone-countertop-preparation-1204-fba204bbceff.webp",
         "width": 1204
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\stone-floor-refined-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-floor-refined-finish-720-f6c5d7ff59d9.webp",
+  "/images/recent-works/marble-stone-care/stone-floor-refined-finish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/stone-floor-refined-finish-720-f6c5d7ff59d9.webp",
     "width": 720,
     "height": 547,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-floor-refined-finish-480-f6c5d7ff59d9.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/stone-floor-refined-finish-480-f6c5d7ff59d9.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\stone-floor-refined-finish-720-f6c5d7ff59d9.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/stone-floor-refined-finish-720-f6c5d7ff59d9.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\vanity-basin-top-renewal.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-basin-top-renewal-1600-787b91f900b0.webp",
+  "/images/recent-works/marble-stone-care/vanity-basin-top-renewal.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/vanity-basin-top-renewal-1600-787b91f900b0.webp",
     "width": 1600,
     "height": 900,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-basin-top-renewal-480-787b91f900b0.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/vanity-basin-top-renewal-480-787b91f900b0.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-basin-top-renewal-960-787b91f900b0.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/vanity-basin-top-renewal-960-787b91f900b0.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-basin-top-renewal-1600-787b91f900b0.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/vanity-basin-top-renewal-1600-787b91f900b0.webp",
         "width": 1600
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\vanity-top-stain-detail.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-top-stain-detail-900-8d03aa7dcc55.webp",
+  "/images/recent-works/marble-stone-care/vanity-top-stain-detail.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/vanity-top-stain-detail-900-8d03aa7dcc55.webp",
     "width": 900,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-top-stain-detail-480-8d03aa7dcc55.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/vanity-top-stain-detail-480-8d03aa7dcc55.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\vanity-top-stain-detail-900-8d03aa7dcc55.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/vanity-top-stain-detail-900-8d03aa7dcc55.webp",
         "width": 900
       }
     ]
   },
-  "/images\\recent-works\\marble-stone-care\\white-kitchen-countertop-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\marble-stone-care\\white-kitchen-countertop-polish-1204-ec0bfde6ad0f.webp",
+  "/images/recent-works/marble-stone-care/white-kitchen-countertop-polish.jpg": {
+    "src": "/optimized/images/recent-works/marble-stone-care/white-kitchen-countertop-polish-1204-ec0bfde6ad0f.webp",
     "width": 1204,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\white-kitchen-countertop-polish-480-ec0bfde6ad0f.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/white-kitchen-countertop-polish-480-ec0bfde6ad0f.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\white-kitchen-countertop-polish-960-ec0bfde6ad0f.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/white-kitchen-countertop-polish-960-ec0bfde6ad0f.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\marble-stone-care\\white-kitchen-countertop-polish-1204-ec0bfde6ad0f.webp",
+        "src": "/optimized/images/recent-works/marble-stone-care/white-kitchen-countertop-polish-1204-ec0bfde6ad0f.webp",
         "width": 1204
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\balcony-room-wood-floor-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\balcony-room-wood-floor-polish-720-9c302b3fe8f1.webp",
+  "/images/recent-works/parquet-flooring/balcony-room-wood-floor-polish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/balcony-room-wood-floor-polish-720-9c302b3fe8f1.webp",
     "width": 720,
     "height": 965,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\balcony-room-wood-floor-polish-480-9c302b3fe8f1.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/balcony-room-wood-floor-polish-480-9c302b3fe8f1.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\balcony-room-wood-floor-polish-720-9c302b3fe8f1.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/balcony-room-wood-floor-polish-720-9c302b3fe8f1.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\completed-parquet-room-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\completed-parquet-room-polish-1080-32c8aa484e6b.webp",
+  "/images/recent-works/parquet-flooring/completed-parquet-room-polish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/completed-parquet-room-polish-1080-32c8aa484e6b.webp",
     "width": 1080,
     "height": 1273,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\completed-parquet-room-polish-480-32c8aa484e6b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/completed-parquet-room-polish-480-32c8aa484e6b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\completed-parquet-room-polish-960-32c8aa484e6b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/completed-parquet-room-polish-960-32c8aa484e6b.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\completed-parquet-room-polish-1080-32c8aa484e6b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/completed-parquet-room-polish-1080-32c8aa484e6b.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\damaged-parquet-board-removal.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-board-removal-1600-cb1e6033a4ab.webp",
+  "/images/recent-works/parquet-flooring/damaged-parquet-board-removal.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-board-removal-1600-cb1e6033a4ab.webp",
     "width": 1600,
     "height": 1205,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-board-removal-480-cb1e6033a4ab.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-board-removal-480-cb1e6033a4ab.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-board-removal-960-cb1e6033a4ab.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-board-removal-960-cb1e6033a4ab.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-board-removal-1600-cb1e6033a4ab.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-board-removal-1600-cb1e6033a4ab.webp",
         "width": 1600
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\damaged-parquet-repair-removal.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-repair-removal-701-b76d05d19286.webp",
+  "/images/recent-works/parquet-flooring/damaged-parquet-repair-removal.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-repair-removal-701-b76d05d19286.webp",
     "width": 701,
     "height": 1044,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-repair-removal-480-b76d05d19286.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-repair-removal-480-b76d05d19286.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\damaged-parquet-repair-removal-701-b76d05d19286.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/damaged-parquet-repair-removal-701-b76d05d19286.webp",
         "width": 701
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\dark-wood-floor-polishing-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\dark-wood-floor-polishing-finish-720-683d5eb13889.webp",
+  "/images/recent-works/parquet-flooring/dark-wood-floor-polishing-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/dark-wood-floor-polishing-finish-720-683d5eb13889.webp",
     "width": 720,
     "height": 873,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\dark-wood-floor-polishing-finish-480-683d5eb13889.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/dark-wood-floor-polishing-finish-480-683d5eb13889.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\dark-wood-floor-polishing-finish-720-683d5eb13889.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/dark-wood-floor-polishing-finish-720-683d5eb13889.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\finished-bedroom-parquet-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-bedroom-parquet-polish-1080-ce7a60b64bf8.webp",
+  "/images/recent-works/parquet-flooring/finished-bedroom-parquet-polish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/finished-bedroom-parquet-polish-1080-ce7a60b64bf8.webp",
     "width": 1080,
     "height": 810,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-bedroom-parquet-polish-480-ce7a60b64bf8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-bedroom-parquet-polish-480-ce7a60b64bf8.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-bedroom-parquet-polish-960-ce7a60b64bf8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-bedroom-parquet-polish-960-ce7a60b64bf8.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-bedroom-parquet-polish-1080-ce7a60b64bf8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-bedroom-parquet-polish-1080-ce7a60b64bf8.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\finished-parquet-bedroom-floor.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-parquet-bedroom-floor-1080-de982a3bca31.webp",
+  "/images/recent-works/parquet-flooring/finished-parquet-bedroom-floor.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/finished-parquet-bedroom-floor-1080-de982a3bca31.webp",
     "width": 1080,
     "height": 1282,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-parquet-bedroom-floor-480-de982a3bca31.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-parquet-bedroom-floor-480-de982a3bca31.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-parquet-bedroom-floor-960-de982a3bca31.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-parquet-bedroom-floor-960-de982a3bca31.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-parquet-bedroom-floor-1080-de982a3bca31.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-parquet-bedroom-floor-1080-de982a3bca31.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\finished-wood-floor-with-staircase.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-wood-floor-with-staircase-720-77b9cf685ff2.webp",
+  "/images/recent-works/parquet-flooring/finished-wood-floor-with-staircase.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/finished-wood-floor-with-staircase-720-77b9cf685ff2.webp",
     "width": 720,
     "height": 800,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-wood-floor-with-staircase-480-77b9cf685ff2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-wood-floor-with-staircase-480-77b9cf685ff2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\finished-wood-floor-with-staircase-720-77b9cf685ff2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/finished-wood-floor-with-staircase-720-77b9cf685ff2.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\gloss-staircase-varnish-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\gloss-staircase-varnish-finish-1080-23ddbb3c4d30.webp",
+  "/images/recent-works/parquet-flooring/gloss-staircase-varnish-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/gloss-staircase-varnish-finish-1080-23ddbb3c4d30.webp",
     "width": 1080,
     "height": 1276,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\gloss-staircase-varnish-finish-480-23ddbb3c4d30.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/gloss-staircase-varnish-finish-480-23ddbb3c4d30.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\gloss-staircase-varnish-finish-960-23ddbb3c4d30.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/gloss-staircase-varnish-finish-960-23ddbb3c4d30.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\gloss-staircase-varnish-finish-1080-23ddbb3c4d30.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/gloss-staircase-varnish-finish-1080-23ddbb3c4d30.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\glossy-parquet-floor-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-parquet-floor-finish-720-1ab7ad7fa05d.webp",
+  "/images/recent-works/parquet-flooring/glossy-parquet-floor-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/glossy-parquet-floor-finish-720-1ab7ad7fa05d.webp",
     "width": 720,
     "height": 901,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-parquet-floor-finish-480-1ab7ad7fa05d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-parquet-floor-finish-480-1ab7ad7fa05d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-parquet-floor-finish-720-1ab7ad7fa05d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-parquet-floor-finish-720-1ab7ad7fa05d.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\glossy-wood-corridor-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-corridor-finish-719-68a8a8479dd2.webp",
+  "/images/recent-works/parquet-flooring/glossy-wood-corridor-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-corridor-finish-719-68a8a8479dd2.webp",
     "width": 719,
     "height": 949,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-corridor-finish-480-68a8a8479dd2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-corridor-finish-480-68a8a8479dd2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-corridor-finish-719-68a8a8479dd2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-corridor-finish-719-68a8a8479dd2.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\glossy-wood-hallway-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-hallway-finish-719-16a36ecb022d.webp",
+  "/images/recent-works/parquet-flooring/glossy-wood-hallway-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-hallway-finish-719-16a36ecb022d.webp",
     "width": 719,
     "height": 919,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-hallway-finish-480-16a36ecb022d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-hallway-finish-480-16a36ecb022d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\glossy-wood-hallway-finish-719-16a36ecb022d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/glossy-wood-hallway-finish-719-16a36ecb022d.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\loose-parquet-replacement-prep.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\loose-parquet-replacement-prep-720-00f23e13404f.webp",
+  "/images/recent-works/parquet-flooring/loose-parquet-replacement-prep.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/loose-parquet-replacement-prep-720-00f23e13404f.webp",
     "width": 720,
     "height": 1088,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\loose-parquet-replacement-prep-480-00f23e13404f.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/loose-parquet-replacement-prep-480-00f23e13404f.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\loose-parquet-replacement-prep-720-00f23e13404f.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/loose-parquet-replacement-prep-720-00f23e13404f.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\modern-timber-staircase-installation.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\modern-timber-staircase-installation-720-297b14d96b65.webp",
+  "/images/recent-works/parquet-flooring/modern-timber-staircase-installation.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/modern-timber-staircase-installation-720-297b14d96b65.webp",
     "width": 720,
     "height": 859,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\modern-timber-staircase-installation-480-297b14d96b65.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/modern-timber-staircase-installation-480-297b14d96b65.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\modern-timber-staircase-installation-720-297b14d96b65.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/modern-timber-staircase-installation-720-297b14d96b65.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\new-varnish-application.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\new-varnish-application-719-732dbd04ad0d.webp",
+  "/images/recent-works/parquet-flooring/new-varnish-application.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/new-varnish-application-719-732dbd04ad0d.webp",
     "width": 719,
     "height": 879,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\new-varnish-application-480-732dbd04ad0d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/new-varnish-application-480-732dbd04ad0d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\new-varnish-application-719-732dbd04ad0d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/new-varnish-application-719-732dbd04ad0d.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\old-varnish-sanding-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\old-varnish-sanding-progress-719-def88582accf.webp",
+  "/images/recent-works/parquet-flooring/old-varnish-sanding-progress.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/old-varnish-sanding-progress-719-def88582accf.webp",
     "width": 719,
     "height": 1186,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\old-varnish-sanding-progress-480-def88582accf.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/old-varnish-sanding-progress-480-def88582accf.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\old-varnish-sanding-progress-719-def88582accf.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/old-varnish-sanding-progress-719-def88582accf.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-board-installation-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-board-installation-progress-719-bbda406e8b3b.webp",
+  "/images/recent-works/parquet-flooring/parquet-board-installation-progress.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-board-installation-progress-719-bbda406e8b3b.webp",
     "width": 719,
     "height": 943,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-board-installation-progress-480-bbda406e8b3b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-board-installation-progress-480-bbda406e8b3b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-board-installation-progress-719-bbda406e8b3b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-board-installation-progress-719-bbda406e8b3b.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-edge-sanding-repair.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-edge-sanding-repair-719-a1aba5898c77.webp",
+  "/images/recent-works/parquet-flooring/parquet-edge-sanding-repair.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-edge-sanding-repair-719-a1aba5898c77.webp",
     "width": 719,
     "height": 1102,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-edge-sanding-repair-480-a1aba5898c77.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-edge-sanding-repair-480-a1aba5898c77.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-edge-sanding-repair-719-a1aba5898c77.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-edge-sanding-repair-719-a1aba5898c77.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-floor-sanding-machine.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-floor-sanding-machine-1287-08609f8220b2.webp",
+  "/images/recent-works/parquet-flooring/parquet-floor-sanding-machine.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-floor-sanding-machine-1287-08609f8220b2.webp",
     "width": 1287,
     "height": 1222,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-floor-sanding-machine-480-08609f8220b2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-floor-sanding-machine-480-08609f8220b2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-floor-sanding-machine-960-08609f8220b2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-floor-sanding-machine-960-08609f8220b2.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-floor-sanding-machine-1287-08609f8220b2.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-floor-sanding-machine-1287-08609f8220b2.webp",
         "width": 1287
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-flooring-installation-layout.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-flooring-installation-layout-1080-9ebc16189925.webp",
+  "/images/recent-works/parquet-flooring/parquet-flooring-installation-layout.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-flooring-installation-layout-1080-9ebc16189925.webp",
     "width": 1080,
     "height": 1261,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-flooring-installation-layout-480-9ebc16189925.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-flooring-installation-layout-480-9ebc16189925.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-flooring-installation-layout-960-9ebc16189925.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-flooring-installation-layout-960-9ebc16189925.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-flooring-installation-layout-1080-9ebc16189925.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-flooring-installation-layout-1080-9ebc16189925.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-repair-handwork.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-handwork-719-2e2069f8135b.webp",
+  "/images/recent-works/parquet-flooring/parquet-repair-handwork.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-handwork-719-2e2069f8135b.webp",
     "width": 719,
     "height": 935,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-handwork-480-2e2069f8135b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-handwork-480-2e2069f8135b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-handwork-719-2e2069f8135b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-handwork-719-2e2069f8135b.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\parquet-repair-restoration-collage.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-restoration-collage-719-e9ab94d0d4f7.webp",
+  "/images/recent-works/parquet-flooring/parquet-repair-restoration-collage.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-restoration-collage-719-e9ab94d0d4f7.webp",
     "width": 719,
     "height": 699,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-restoration-collage-480-e9ab94d0d4f7.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-restoration-collage-480-e9ab94d0d4f7.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\parquet-repair-restoration-collage-719-e9ab94d0d4f7.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/parquet-repair-restoration-collage-719-e9ab94d0d4f7.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\polished-wood-floor-under-stairs.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\polished-wood-floor-under-stairs-1080-0330fef14b5a.webp",
+  "/images/recent-works/parquet-flooring/polished-wood-floor-under-stairs.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/polished-wood-floor-under-stairs-1080-0330fef14b5a.webp",
     "width": 1080,
     "height": 1293,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\polished-wood-floor-under-stairs-480-0330fef14b5a.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/polished-wood-floor-under-stairs-480-0330fef14b5a.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\polished-wood-floor-under-stairs-960-0330fef14b5a.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/polished-wood-floor-under-stairs-960-0330fef14b5a.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\polished-wood-floor-under-stairs-1080-0330fef14b5a.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/polished-wood-floor-under-stairs-1080-0330fef14b5a.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\staircase-tread-installation.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\staircase-tread-installation-1080-04549a63a1a8.webp",
+  "/images/recent-works/parquet-flooring/staircase-tread-installation.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/staircase-tread-installation-1080-04549a63a1a8.webp",
     "width": 1080,
     "height": 1281,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\staircase-tread-installation-480-04549a63a1a8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/staircase-tread-installation-480-04549a63a1a8.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\staircase-tread-installation-960-04549a63a1a8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/staircase-tread-installation-960-04549a63a1a8.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\staircase-tread-installation-1080-04549a63a1a8.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/staircase-tread-installation-1080-04549a63a1a8.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\timber-floor-varnish-application.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\timber-floor-varnish-application-719-cf95dde14375.webp",
+  "/images/recent-works/parquet-flooring/timber-floor-varnish-application.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/timber-floor-varnish-application-719-cf95dde14375.webp",
     "width": 719,
     "height": 529,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\timber-floor-varnish-application-480-cf95dde14375.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/timber-floor-varnish-application-480-cf95dde14375.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\timber-floor-varnish-application-719-cf95dde14375.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/timber-floor-varnish-application-719-cf95dde14375.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\varnished-timber-staircase-close.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\varnished-timber-staircase-close-720-bb9d0f1991eb.webp",
+  "/images/recent-works/parquet-flooring/varnished-timber-staircase-close.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/varnished-timber-staircase-close-720-bb9d0f1991eb.webp",
     "width": 720,
     "height": 1075,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\varnished-timber-staircase-close-480-bb9d0f1991eb.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/varnished-timber-staircase-close-480-bb9d0f1991eb.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\varnished-timber-staircase-close-720-bb9d0f1991eb.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/varnished-timber-staircase-close-720-bb9d0f1991eb.webp",
         "width": 720
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\window-room-parquet-polish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\window-room-parquet-polish-1080-b3077c41ed28.webp",
+  "/images/recent-works/parquet-flooring/window-room-parquet-polish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/window-room-parquet-polish-1080-b3077c41ed28.webp",
     "width": 1080,
     "height": 1220,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\window-room-parquet-polish-480-b3077c41ed28.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/window-room-parquet-polish-480-b3077c41ed28.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\window-room-parquet-polish-960-b3077c41ed28.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/window-room-parquet-polish-960-b3077c41ed28.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\window-room-parquet-polish-1080-b3077c41ed28.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/window-room-parquet-polish-1080-b3077c41ed28.webp",
         "width": 1080
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\wood-floor-sanding-varnishing-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-sanding-varnishing-progress-719-d1261fe2319d.webp",
+  "/images/recent-works/parquet-flooring/wood-floor-sanding-varnishing-progress.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-sanding-varnishing-progress-719-d1261fe2319d.webp",
     "width": 719,
     "height": 709,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-sanding-varnishing-progress-480-d1261fe2319d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-sanding-varnishing-progress-480-d1261fe2319d.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-sanding-varnishing-progress-719-d1261fe2319d.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-sanding-varnishing-progress-719-d1261fe2319d.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\parquet-flooring\\wood-floor-threshold-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-threshold-finish-719-035d9e8fff8b.webp",
+  "/images/recent-works/parquet-flooring/wood-floor-threshold-finish.jpg": {
+    "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-threshold-finish-719-035d9e8fff8b.webp",
     "width": 719,
     "height": 526,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-threshold-finish-480-035d9e8fff8b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-threshold-finish-480-035d9e8fff8b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\parquet-flooring\\wood-floor-threshold-finish-719-035d9e8fff8b.webp",
+        "src": "/optimized/images/recent-works/parquet-flooring/wood-floor-threshold-finish-719-035d9e8fff8b.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\balcony-deck-repair-before-after.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\balcony-deck-repair-before-after-719-1d295d6eee7f.webp",
+  "/images/recent-works/timber-wood-repair/balcony-deck-repair-before-after.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/balcony-deck-repair-before-after-719-1d295d6eee7f.webp",
     "width": 719,
     "height": 701,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\balcony-deck-repair-before-after-480-1d295d6eee7f.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/balcony-deck-repair-before-after-480-1d295d6eee7f.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\balcony-deck-repair-before-after-719-1d295d6eee7f.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/balcony-deck-repair-before-after-719-1d295d6eee7f.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\dark-balcony-timber-deck-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\dark-balcony-timber-deck-finish-719-6b2c28340b1b.webp",
+  "/images/recent-works/timber-wood-repair/dark-balcony-timber-deck-finish.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/dark-balcony-timber-deck-finish-719-6b2c28340b1b.webp",
     "width": 719,
     "height": 998,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\dark-balcony-timber-deck-finish-480-6b2c28340b1b.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/dark-balcony-timber-deck-finish-480-6b2c28340b1b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\dark-balcony-timber-deck-finish-719-6b2c28340b1b.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/dark-balcony-timber-deck-finish-719-6b2c28340b1b.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\finished-balcony-timber-deck.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\finished-balcony-timber-deck-719-c9aa0cb6f8f2.webp",
+  "/images/recent-works/timber-wood-repair/finished-balcony-timber-deck.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/finished-balcony-timber-deck-719-c9aa0cb6f8f2.webp",
     "width": 719,
     "height": 389,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\finished-balcony-timber-deck-480-c9aa0cb6f8f2.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/finished-balcony-timber-deck-480-c9aa0cb6f8f2.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\finished-balcony-timber-deck-719-c9aa0cb6f8f2.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/finished-balcony-timber-deck-719-c9aa0cb6f8f2.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\gloss-coated-small-timber-deck.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\gloss-coated-small-timber-deck-719-673e1dec0270.webp",
+  "/images/recent-works/timber-wood-repair/gloss-coated-small-timber-deck.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/gloss-coated-small-timber-deck-719-673e1dec0270.webp",
     "width": 719,
     "height": 1188,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\gloss-coated-small-timber-deck-480-673e1dec0270.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/gloss-coated-small-timber-deck-480-673e1dec0270.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\gloss-coated-small-timber-deck-719-673e1dec0270.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/gloss-coated-small-timber-deck-719-673e1dec0270.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\outdoor-timber-deck-protective-coating.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\outdoor-timber-deck-protective-coating-719-73f569449eee.webp",
+  "/images/recent-works/timber-wood-repair/outdoor-timber-deck-protective-coating.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/outdoor-timber-deck-protective-coating-719-73f569449eee.webp",
     "width": 719,
     "height": 934,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\outdoor-timber-deck-protective-coating-480-73f569449eee.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/outdoor-timber-deck-protective-coating-480-73f569449eee.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\outdoor-timber-deck-protective-coating-719-73f569449eee.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/outdoor-timber-deck-protective-coating-719-73f569449eee.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\timber-balcony-deck-and-floor-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-balcony-deck-and-floor-finish-719-0335da948910.webp",
+  "/images/recent-works/timber-wood-repair/timber-balcony-deck-and-floor-finish.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/timber-balcony-deck-and-floor-finish-719-0335da948910.webp",
     "width": 719,
     "height": 929,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-balcony-deck-and-floor-finish-480-0335da948910.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/timber-balcony-deck-and-floor-finish-480-0335da948910.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-balcony-deck-and-floor-finish-719-0335da948910.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/timber-balcony-deck-and-floor-finish-719-0335da948910.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\timber-wood-repair\\timber-deck-sanding-in-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-deck-sanding-in-progress-719-56f262930737.webp",
+  "/images/recent-works/timber-wood-repair/timber-deck-sanding-in-progress.jpg": {
+    "src": "/optimized/images/recent-works/timber-wood-repair/timber-deck-sanding-in-progress-719-56f262930737.webp",
     "width": 719,
     "height": 898,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-deck-sanding-in-progress-480-56f262930737.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/timber-deck-sanding-in-progress-480-56f262930737.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\timber-wood-repair\\timber-deck-sanding-in-progress-719-56f262930737.webp",
+        "src": "/optimized/images/recent-works/timber-wood-repair/timber-deck-sanding-in-progress-719-56f262930737.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\vinyl-flooring\\brown-vinyl-plank-installation.jpg": {
-    "src": "/optimized\\images\\recent-works\\vinyl-flooring\\brown-vinyl-plank-installation-1100-3be5198cb26b.webp",
+  "/images/recent-works/vinyl-flooring/brown-vinyl-plank-installation.jpg": {
+    "src": "/optimized/images/recent-works/vinyl-flooring/brown-vinyl-plank-installation-1100-3be5198cb26b.webp",
     "width": 1100,
     "height": 1430,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\brown-vinyl-plank-installation-480-3be5198cb26b.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/brown-vinyl-plank-installation-480-3be5198cb26b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\brown-vinyl-plank-installation-960-3be5198cb26b.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/brown-vinyl-plank-installation-960-3be5198cb26b.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\brown-vinyl-plank-installation-1100-3be5198cb26b.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/brown-vinyl-plank-installation-1100-3be5198cb26b.webp",
         "width": 1100
       }
     ]
   },
-  "/images\\recent-works\\vinyl-flooring\\grey-vinyl-room-installation.jpg": {
-    "src": "/optimized\\images\\recent-works\\vinyl-flooring\\grey-vinyl-room-installation-719-93c01cbe5631.webp",
+  "/images/recent-works/vinyl-flooring/grey-vinyl-room-installation.jpg": {
+    "src": "/optimized/images/recent-works/vinyl-flooring/grey-vinyl-room-installation-719-93c01cbe5631.webp",
     "width": 719,
     "height": 930,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\grey-vinyl-room-installation-480-93c01cbe5631.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/grey-vinyl-room-installation-480-93c01cbe5631.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\grey-vinyl-room-installation-719-93c01cbe5631.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/grey-vinyl-room-installation-719-93c01cbe5631.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\vinyl-flooring\\herringbone-vinyl-floor-installation.jpg": {
-    "src": "/optimized\\images\\recent-works\\vinyl-flooring\\herringbone-vinyl-floor-installation-1448-16a2092eb235.webp",
+  "/images/recent-works/vinyl-flooring/herringbone-vinyl-floor-installation.jpg": {
+    "src": "/optimized/images/recent-works/vinyl-flooring/herringbone-vinyl-floor-installation-1448-16a2092eb235.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\herringbone-vinyl-floor-installation-480-16a2092eb235.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/herringbone-vinyl-floor-installation-480-16a2092eb235.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\herringbone-vinyl-floor-installation-960-16a2092eb235.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/herringbone-vinyl-floor-installation-960-16a2092eb235.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\herringbone-vinyl-floor-installation-1448-16a2092eb235.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/herringbone-vinyl-floor-installation-1448-16a2092eb235.webp",
         "width": 1448
       }
     ]
   },
-  "/images\\recent-works\\vinyl-flooring\\light-oak-vinyl-installation-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\vinyl-flooring\\light-oak-vinyl-installation-progress-1448-f93cfdc606cd.webp",
+  "/images/recent-works/vinyl-flooring/light-oak-vinyl-installation-progress.jpg": {
+    "src": "/optimized/images/recent-works/vinyl-flooring/light-oak-vinyl-installation-progress-1448-f93cfdc606cd.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\light-oak-vinyl-installation-progress-480-f93cfdc606cd.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/light-oak-vinyl-installation-progress-480-f93cfdc606cd.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\light-oak-vinyl-installation-progress-960-f93cfdc606cd.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/light-oak-vinyl-installation-progress-960-f93cfdc606cd.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\light-oak-vinyl-installation-progress-1448-f93cfdc606cd.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/light-oak-vinyl-installation-progress-1448-f93cfdc606cd.webp",
         "width": 1448
       }
     ]
   },
-  "/images\\recent-works\\vinyl-flooring\\room-vinyl-floor-replacement-progress.jpg": {
-    "src": "/optimized\\images\\recent-works\\vinyl-flooring\\room-vinyl-floor-replacement-progress-719-19e4decb943a.webp",
+  "/images/recent-works/vinyl-flooring/room-vinyl-floor-replacement-progress.jpg": {
+    "src": "/optimized/images/recent-works/vinyl-flooring/room-vinyl-floor-replacement-progress-719-19e4decb943a.webp",
     "width": 719,
     "height": 880,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\room-vinyl-floor-replacement-progress-480-19e4decb943a.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/room-vinyl-floor-replacement-progress-480-19e4decb943a.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\vinyl-flooring\\room-vinyl-floor-replacement-progress-719-19e4decb943a.webp",
+        "src": "/optimized/images/recent-works/vinyl-flooring/room-vinyl-floor-replacement-progress-719-19e4decb943a.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\wood-decking\\covered-patio-wood-deck-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\wood-decking\\covered-patio-wood-deck-finish-719-467272f2698a.webp",
+  "/images/recent-works/wood-decking/covered-patio-wood-deck-finish.jpg": {
+    "src": "/optimized/images/recent-works/wood-decking/covered-patio-wood-deck-finish-719-467272f2698a.webp",
     "width": 719,
     "height": 947,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\covered-patio-wood-deck-finish-480-467272f2698a.webp",
+        "src": "/optimized/images/recent-works/wood-decking/covered-patio-wood-deck-finish-480-467272f2698a.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\covered-patio-wood-deck-finish-719-467272f2698a.webp",
+        "src": "/optimized/images/recent-works/wood-decking/covered-patio-wood-deck-finish-719-467272f2698a.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\wood-decking\\garden-wood-deck-protective-coating.jpg": {
-    "src": "/optimized\\images\\recent-works\\wood-decking\\garden-wood-deck-protective-coating-719-ce13b3c0d50b.webp",
+  "/images/recent-works/wood-decking/garden-wood-deck-protective-coating.jpg": {
+    "src": "/optimized/images/recent-works/wood-decking/garden-wood-deck-protective-coating-719-ce13b3c0d50b.webp",
     "width": 719,
     "height": 940,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\garden-wood-deck-protective-coating-480-ce13b3c0d50b.webp",
+        "src": "/optimized/images/recent-works/wood-decking/garden-wood-deck-protective-coating-480-ce13b3c0d50b.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\garden-wood-deck-protective-coating-719-ce13b3c0d50b.webp",
+        "src": "/optimized/images/recent-works/wood-decking/garden-wood-deck-protective-coating-719-ce13b3c0d50b.webp",
         "width": 719
       }
     ]
   },
-  "/images\\recent-works\\wood-decking\\restored-balcony-wood-deck-finish.jpg": {
-    "src": "/optimized\\images\\recent-works\\wood-decking\\restored-balcony-wood-deck-finish-1086-e021a94972fc.webp",
+  "/images/recent-works/wood-decking/restored-balcony-wood-deck-finish.jpg": {
+    "src": "/optimized/images/recent-works/wood-decking/restored-balcony-wood-deck-finish-1086-e021a94972fc.webp",
     "width": 1086,
     "height": 1448,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\restored-balcony-wood-deck-finish-480-e021a94972fc.webp",
+        "src": "/optimized/images/recent-works/wood-decking/restored-balcony-wood-deck-finish-480-e021a94972fc.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\restored-balcony-wood-deck-finish-960-e021a94972fc.webp",
+        "src": "/optimized/images/recent-works/wood-decking/restored-balcony-wood-deck-finish-960-e021a94972fc.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\restored-balcony-wood-deck-finish-1086-e021a94972fc.webp",
+        "src": "/optimized/images/recent-works/wood-decking/restored-balcony-wood-deck-finish-1086-e021a94972fc.webp",
         "width": 1086
       }
     ]
   },
-  "/images\\recent-works\\wood-decking\\weathered-wood-deck-before-restoration.jpg": {
-    "src": "/optimized\\images\\recent-works\\wood-decking\\weathered-wood-deck-before-restoration-1200-64f561984d42.webp",
+  "/images/recent-works/wood-decking/weathered-wood-deck-before-restoration.jpg": {
+    "src": "/optimized/images/recent-works/wood-decking/weathered-wood-deck-before-restoration-1200-64f561984d42.webp",
     "width": 1200,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\weathered-wood-deck-before-restoration-480-64f561984d42.webp",
+        "src": "/optimized/images/recent-works/wood-decking/weathered-wood-deck-before-restoration-480-64f561984d42.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\weathered-wood-deck-before-restoration-960-64f561984d42.webp",
+        "src": "/optimized/images/recent-works/wood-decking/weathered-wood-deck-before-restoration-960-64f561984d42.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\weathered-wood-deck-before-restoration-1200-64f561984d42.webp",
+        "src": "/optimized/images/recent-works/wood-decking/weathered-wood-deck-before-restoration-1200-64f561984d42.webp",
         "width": 1200
       }
     ]
   },
-  "/images\\recent-works\\wood-decking\\wood-deck-before-after-restoration.jpg": {
-    "src": "/optimized\\images\\recent-works\\wood-decking\\wood-deck-before-after-restoration-1200-fd2b13e23999.webp",
+  "/images/recent-works/wood-decking/wood-deck-before-after-restoration.jpg": {
+    "src": "/optimized/images/recent-works/wood-decking/wood-deck-before-after-restoration-1200-fd2b13e23999.webp",
     "width": 1200,
     "height": 1600,
     "candidates": [
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\wood-deck-before-after-restoration-480-fd2b13e23999.webp",
+        "src": "/optimized/images/recent-works/wood-decking/wood-deck-before-after-restoration-480-fd2b13e23999.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\wood-deck-before-after-restoration-960-fd2b13e23999.webp",
+        "src": "/optimized/images/recent-works/wood-decking/wood-deck-before-after-restoration-960-fd2b13e23999.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\recent-works\\wood-decking\\wood-deck-before-after-restoration-1200-fd2b13e23999.webp",
+        "src": "/optimized/images/recent-works/wood-decking/wood-deck-before-after-restoration-1200-fd2b13e23999.webp",
         "width": 1200
       }
     ]
   },
-  "/images\\services\\general-floor-care-new.jpeg": {
-    "src": "/optimized\\images\\services\\general-floor-care-new-1448-6d9ac3f715f3.webp",
+  "/images/services/general-floor-care-new.jpeg": {
+    "src": "/optimized/images/services/general-floor-care-new-1448-6d9ac3f715f3.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\general-floor-care-new-480-6d9ac3f715f3.webp",
+        "src": "/optimized/images/services/general-floor-care-new-480-6d9ac3f715f3.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\general-floor-care-new-960-6d9ac3f715f3.webp",
+        "src": "/optimized/images/services/general-floor-care-new-960-6d9ac3f715f3.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\general-floor-care-new-1448-6d9ac3f715f3.webp",
+        "src": "/optimized/images/services/general-floor-care-new-1448-6d9ac3f715f3.webp",
         "width": 1448
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/general-floor-care-new-hero-avif60-1448-6d9ac3f715f3.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/general-floor-care-new-card-960-6d9ac3f715f3.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/general-floor-care-new-card-480-6d9ac3f715f3.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/general-floor-care-new-card-960-6d9ac3f715f3.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\glossy-teak-balcony-amid-tropical-greenery.png": {
-    "src": "/optimized\\images\\services\\glossy-teak-balcony-amid-tropical-greenery-1086-988b2bcf636e.webp",
+  "/images/services/glossy-teak-balcony-amid-tropical-greenery.png": {
+    "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-1086-988b2bcf636e.webp",
     "width": 1086,
     "height": 1448,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\glossy-teak-balcony-amid-tropical-greenery-480-988b2bcf636e.webp",
+        "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-480-988b2bcf636e.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\glossy-teak-balcony-amid-tropical-greenery-960-988b2bcf636e.webp",
+        "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-960-988b2bcf636e.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\glossy-teak-balcony-amid-tropical-greenery-1086-988b2bcf636e.webp",
+        "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-1086-988b2bcf636e.webp",
         "width": 1086
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-hero-avif60-1086-988b2bcf636e.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-card-960-988b2bcf636e.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-card-480-988b2bcf636e.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/glossy-teak-balcony-amid-tropical-greenery-card-960-988b2bcf636e.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\grouting-services.jpeg": {
-    "src": "/optimized\\images\\services\\grouting-services-1055-c5fb0e4d16d1.webp",
+  "/images/services/grouting-services.jpeg": {
+    "src": "/optimized/images/services/grouting-services-1055-c5fb0e4d16d1.webp",
     "width": 1055,
     "height": 1490,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\grouting-services-480-c5fb0e4d16d1.webp",
+        "src": "/optimized/images/services/grouting-services-480-c5fb0e4d16d1.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\grouting-services-960-c5fb0e4d16d1.webp",
+        "src": "/optimized/images/services/grouting-services-960-c5fb0e4d16d1.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\grouting-services-1055-c5fb0e4d16d1.webp",
+        "src": "/optimized/images/services/grouting-services-1055-c5fb0e4d16d1.webp",
         "width": 1055
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/grouting-services-hero-avif60-1055-c5fb0e4d16d1.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/grouting-services-card-960-c5fb0e4d16d1.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/grouting-services-card-480-c5fb0e4d16d1.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/grouting-services-card-960-c5fb0e4d16d1.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\marble-stone-care-new.png": {
-    "src": "/optimized\\images\\services\\marble-stone-care-new-1086-3829e1a06c63.webp",
+  "/images/services/marble-stone-care-new.png": {
+    "src": "/optimized/images/services/marble-stone-care-new-1086-3829e1a06c63.webp",
     "width": 1086,
     "height": 1448,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\marble-stone-care-new-480-3829e1a06c63.webp",
+        "src": "/optimized/images/services/marble-stone-care-new-480-3829e1a06c63.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\marble-stone-care-new-960-3829e1a06c63.webp",
+        "src": "/optimized/images/services/marble-stone-care-new-960-3829e1a06c63.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\marble-stone-care-new-1086-3829e1a06c63.webp",
+        "src": "/optimized/images/services/marble-stone-care-new-1086-3829e1a06c63.webp",
         "width": 1086
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/marble-stone-care-new-hero-avif60-1086-3829e1a06c63.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/marble-stone-care-new-card-960-3829e1a06c63.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/marble-stone-care-new-card-480-3829e1a06c63.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/marble-stone-care-new-card-960-3829e1a06c63.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\parquet-flooring-new.png": {
-    "src": "/optimized\\images\\services\\parquet-flooring-new-1086-3890b6524cb5.webp",
+  "/images/services/parquet-flooring-new.png": {
+    "src": "/optimized/images/services/parquet-flooring-new-1086-3890b6524cb5.webp",
     "width": 1086,
     "height": 1448,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\parquet-flooring-new-480-3890b6524cb5.webp",
+        "src": "/optimized/images/services/parquet-flooring-new-480-3890b6524cb5.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\parquet-flooring-new-960-3890b6524cb5.webp",
+        "src": "/optimized/images/services/parquet-flooring-new-960-3890b6524cb5.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\parquet-flooring-new-1086-3890b6524cb5.webp",
+        "src": "/optimized/images/services/parquet-flooring-new-1086-3890b6524cb5.webp",
         "width": 1086
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/parquet-flooring-new-hero-avif60-1086-3890b6524cb5.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/parquet-flooring-new-card-960-3890b6524cb5.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/parquet-flooring-new-card-480-3890b6524cb5.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/parquet-flooring-new-card-960-3890b6524cb5.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\timber-wood-repair-new.png": {
-    "src": "/optimized\\images\\services\\timber-wood-repair-new-1536-8cf1510c6395.webp",
+  "/images/services/timber-wood-repair-new.png": {
+    "src": "/optimized/images/services/timber-wood-repair-new-1536-8cf1510c6395.webp",
     "width": 1536,
     "height": 1024,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\timber-wood-repair-new-480-8cf1510c6395.webp",
+        "src": "/optimized/images/services/timber-wood-repair-new-480-8cf1510c6395.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\timber-wood-repair-new-960-8cf1510c6395.webp",
+        "src": "/optimized/images/services/timber-wood-repair-new-960-8cf1510c6395.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\timber-wood-repair-new-1536-8cf1510c6395.webp",
+        "src": "/optimized/images/services/timber-wood-repair-new-1536-8cf1510c6395.webp",
         "width": 1536
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/timber-wood-repair-new-hero-avif60-1536-8cf1510c6395.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/timber-wood-repair-new-card-960-8cf1510c6395.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/timber-wood-repair-new-card-480-8cf1510c6395.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/timber-wood-repair-new-card-960-8cf1510c6395.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\vinyl-flooring.jpeg": {
-    "src": "/optimized\\images\\services\\vinyl-flooring-1448-e0bf3aae112f.webp",
+  "/images/services/vinyl-flooring.jpeg": {
+    "src": "/optimized/images/services/vinyl-flooring-1448-e0bf3aae112f.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\vinyl-flooring-480-e0bf3aae112f.webp",
+        "src": "/optimized/images/services/vinyl-flooring-480-e0bf3aae112f.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\vinyl-flooring-960-e0bf3aae112f.webp",
+        "src": "/optimized/images/services/vinyl-flooring-960-e0bf3aae112f.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\vinyl-flooring-1448-e0bf3aae112f.webp",
+        "src": "/optimized/images/services/vinyl-flooring-1448-e0bf3aae112f.webp",
         "width": 1448
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/vinyl-flooring-hero-avif60-1448-e0bf3aae112f.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/vinyl-flooring-card-960-e0bf3aae112f.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/vinyl-flooring-card-480-e0bf3aae112f.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/vinyl-flooring-card-960-e0bf3aae112f.webp",
+          "width": 960
+        }
+      ]
+    }
   },
-  "/images\\services\\wood-decking.jpeg": {
-    "src": "/optimized\\images\\services\\wood-decking-1448-01ea808f1112.webp",
+  "/images/services/wood-decking.jpeg": {
+    "src": "/optimized/images/services/wood-decking-1448-01ea808f1112.webp",
     "width": 1448,
     "height": 1086,
     "candidates": [
       {
-        "src": "/optimized\\images\\services\\wood-decking-480-01ea808f1112.webp",
+        "src": "/optimized/images/services/wood-decking-480-01ea808f1112.webp",
         "width": 480
       },
       {
-        "src": "/optimized\\images\\services\\wood-decking-960-01ea808f1112.webp",
+        "src": "/optimized/images/services/wood-decking-960-01ea808f1112.webp",
         "width": 960
       },
       {
-        "src": "/optimized\\images\\services\\wood-decking-1448-01ea808f1112.webp",
+        "src": "/optimized/images/services/wood-decking-1448-01ea808f1112.webp",
         "width": 1448
       }
-    ]
+    ],
+    "hero": {
+      "src": "/optimized/images/services/wood-decking-hero-avif60-1448-01ea808f1112.avif",
+      "type": "image/avif"
+    },
+    "card": {
+      "src": "/optimized/images/services/wood-decking-card-960-01ea808f1112.webp",
+      "width": 960,
+      "height": 600,
+      "candidates": [
+        {
+          "src": "/optimized/images/services/wood-decking-card-480-01ea808f1112.webp",
+          "width": 480
+        },
+        {
+          "src": "/optimized/images/services/wood-decking-card-960-01ea808f1112.webp",
+          "width": 960
+        }
+      ]
+    }
   },
   "/update-Pro.png": {
-    "src": "/optimized\\update-Pro-480-07db02799748.webp",
+    "src": "/optimized/update-Pro-480-07db02799748.webp",
     "width": 480,
     "height": 240,
     "candidates": [
       {
-        "src": "/optimized\\update-Pro-160-07db02799748.webp",
+        "src": "/optimized/update-Pro-160-07db02799748.webp",
         "width": 160
       },
       {
-        "src": "/optimized\\update-Pro-240-07db02799748.webp",
+        "src": "/optimized/update-Pro-240-07db02799748.webp",
         "width": 240
       },
       {
-        "src": "/optimized\\update-Pro-320-07db02799748.webp",
+        "src": "/optimized/update-Pro-320-07db02799748.webp",
         "width": 320
       },
       {
-        "src": "/optimized\\update-Pro-480-07db02799748.webp",
+        "src": "/optimized/update-Pro-480-07db02799748.webp",
         "width": 480
       }
     ]
