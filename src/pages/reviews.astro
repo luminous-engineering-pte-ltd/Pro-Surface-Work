@@ -1,0 +1,200 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { heroStyle } from '@/data/images';
+import { company, corePages } from '@/data/services';
+import { reviewPlatforms, reviewFaqs, trustpilotExcerpt } from '@/data/reviews';
+
+const page = corePages.find((page) => page.href === '/reviews/')!;
+const heroImage = '/images/home-banner.jpeg';
+const [google, facebook, trustpilot] = reviewPlatforms;
+const whatsapp = `https://wa.me/${company.whatsapp}`;
+const trustpilotWriteUrl = 'https://www.trustpilot.com/evaluate/prosurfaceworks.com';
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': new URL('/reviews/#webpage', Astro.site).href,
+    url: new URL('/reviews/', Astro.site).href,
+    name: page.title,
+    description: page.description,
+    about: { '@id': new URL('/#business', Astro.site).href },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: reviewPlatforms.map((platform, index) => ({ '@type': 'ListItem', position: index + 1, name: `${company.name} on ${platform.name}`, url: platform.href }))
+    }
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Reviews', item: new URL('/reviews/', Astro.site).href }
+    ]
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: reviewFaqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } }))
+  }
+];
+---
+
+<BaseLayout title={page.title} description={page.description} image={heroImage} schema={schema}>
+  <section class="hero reviews-hero" style={heroStyle(heroImage)}>
+    <div class="container hero-copy">
+      <Breadcrumb items={[{ href: '/', label: 'Home' }, { href: '/reviews/', label: 'Reviews' }]} />
+      <div class="eyebrow">Customer experiences</div>
+      <h1>Pro Surface Works Reviews: What Our Customers Say</h1>
+      <p>Letting someone sand your parquet or grind your marble is a big decision. Once the top layer is gone, it does not come back, so it makes sense to see how other jobs turned out before you book.</p>
+      <div class="hero-actions">
+        <a class="btn light" href="#review-platforms">Read customer reviews</a>
+        <a class="btn ghost" href="#leave-a-review">Leave a review</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="reviews-content">
+    <div class="container reading-width">
+      <div class="reviews-intro">
+        <p>This page brings together links to reviews our customers have left on Google, Facebook, Trustpilot, and Carousell. Each link takes you to the original platform, so you can read the full review, check the date, and see who wrote it.</p>
+        <p>Pro Surface Works has been restoring floors and surfaces in Singapore since 2016, with an in-house team that works across HDB flats, condominiums, landed homes, and commercial spaces islandwide.</p>
+      </div>
+
+      <section class="review-section" id="review-platforms" aria-labelledby="platforms-heading">
+        <div class="eyebrow">Independent platforms</div>
+        <h2 id="platforms-heading">Where to Find Our Reviews</h2>
+        <p>You can read Pro Surface Works reviews on four main platforms. All of them are run independently of us.</p>
+        <div class="table-wrap" role="region" aria-label="Review platforms" tabindex="0">
+          <table>
+            <caption class="sr-only">Where to read Pro Surface Works customer reviews</caption>
+            <thead><tr><th scope="col">Platform</th><th scope="col">What you will find</th><th scope="col">Link</th></tr></thead>
+            <tbody>
+              {reviewPlatforms.map((platform) => (
+                <tr><th scope="row">{platform.name}</th><td>{platform.description}</td><td><a href={platform.href} target="_blank" rel="noopener noreferrer">{platform.label}<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="review-section policy" aria-labelledby="policy-heading">
+        <div class="eyebrow">Our approach</div>
+        <h2 id="policy-heading">How We Handle Reviews</h2>
+        <p>Reviews are only useful if they are honest. These are the rules we follow for reviews on this page and on our profiles.</p>
+        <ul>
+          <li><strong>We do not pay for reviews.</strong> No discounts, gifts, or free services are offered in exchange for a review.</li>
+          <li><strong>We do not choose only the good ones on our profiles.</strong> Google, Facebook, and Trustpilot control what appears there, and we cannot remove a review because we disagree with it.</li>
+          <li><strong>Excerpts are not rewritten.</strong> If a review is shortened on this page, it is only for length, and the link takes you to the full version.</li>
+          <li><strong>Names are shown with permission.</strong> When we feature an excerpt, we use the first name and last initial as the customer posted it.</li>
+          <li><strong>We reply to feedback.</strong> If something went wrong, we would rather hear it and fix it under our workmanship warranty.</li>
+        </ul>
+      </section>
+
+      <div class="platform-sections">
+        <section class="platform-card" id="google-reviews" aria-labelledby="google-heading">
+          <span class="platform-number" aria-hidden="true">01 / Google</span>
+          <h2 id="google-heading">Google Reviews</h2>
+          <p>Google is where most of our customers leave feedback after a job. These reviews are tied to the reviewer's Google account and appear on our Google Maps listing.</p>
+          <a class="platform-link" href={google.href} target="_blank" rel="noopener noreferrer">See all Google reviews <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </section>
+        <section class="platform-card" id="facebook-reviews" aria-labelledby="facebook-heading">
+          <span class="platform-number" aria-hidden="true">02 / Facebook</span>
+          <h2 id="facebook-heading">Facebook Reviews</h2>
+          <p>Some customers find us through Facebook and leave a recommendation on our page once the work is done.</p>
+          <a class="platform-link" href={facebook.href} target="_blank" rel="noopener noreferrer">Read Facebook recommendations <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </section>
+        <section class="platform-card" id="trustpilot-reviews" aria-labelledby="trustpilot-heading">
+          <span class="platform-number" aria-hidden="true">03 / Trustpilot</span>
+          <h2 id="trustpilot-heading">Trustpilot Reviews</h2>
+          <p>Our Trustpilot profile is new, so there are not many reviews there yet. Trustpilot is fully independent and lets anyone who has used our service post a review.</p>
+          <p>If you have worked with us, you can be one of the first to <a href={trustpilotWriteUrl}>review Pro Surface Works on Trustpilot</a>.</p>
+          <figure class="review-excerpt">
+            <blockquote cite={trustpilotExcerpt.href}><p>“{trustpilotExcerpt.text}”</p></blockquote>
+            <figcaption>Customer review on Trustpilot · <time datetime={trustpilotExcerpt.published}>{trustpilotExcerpt.publishedLabel}</time><br /><a href={trustpilotExcerpt.href}>Read the full original review</a></figcaption>
+          </figure>
+          <a class="platform-link" href={trustpilot.href} target="_blank" rel="noopener noreferrer">Read on Trustpilot <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </section>
+      </div>
+
+      <section class="review-section" aria-labelledby="work-heading">
+        <h2 id="work-heading">The Work Behind the Reviews</h2>
+        <p>Reviews tell you how customers felt. Photos show what was actually done. Explore our <a href="/projects/">projects page</a> for an introduction to our restoration work, or contact us for examples relevant to your floor or surface.</p>
+      </section>
+
+      <section class="review-section" id="leave-a-review" aria-labelledby="leave-heading">
+        <div class="eyebrow">Share your experience</div>
+        <h2 id="leave-heading">Leave a Review</h2>
+        <p>If we have worked on your home or premises, your review helps the next person decide. It takes about two minutes.</p>
+        <ol>
+          <li><strong>Google:</strong> open our <a href={google.href}>Google Maps listing</a>, tap Reviews, then Write a review.</li>
+          <li><strong>Facebook:</strong> go to our <a href={facebook.href}>Facebook Reviews page</a> and share whether you recommend us, along with your experience.</li>
+          <li><strong>Trustpilot:</strong> use this <a href={trustpilotWriteUrl}>Trustpilot review link</a> and rate your experience.</li>
+        </ol>
+        <p>Please mention the service, the type of property, and anything that stood out, good or bad. That detail is what makes a review useful to other people.</p>
+      </section>
+
+      <section class="review-section" aria-labelledby="faq-heading">
+        <div class="eyebrow">Your questions, answered</div>
+        <h2 id="faq-heading">Questions About Our Reviews</h2>
+        <div class="review-faqs">
+          {reviewFaqs.map((faq) => <div class="faq-item"><h3>{faq.question}</h3><p>{faq.answer}</p></div>)}
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="section dark reviews-cta" aria-labelledby="cta-heading">
+    <div class="container reading-width">
+      <div class="eyebrow">Free quotes · Singapore islandwide</div>
+      <h2 id="cta-heading">Planning a Job? Talk to Us First</h2>
+      <p>Send us a few photos of the floor or surface on <a href={whatsapp}>WhatsApp at +65 8597 9456</a> and tell us what bothers you about it. We usually reply within about 10 minutes, every day from 8am to 8pm, and quotes are free. You can also <a href="/contact/">request a quote online</a>.</p>
+      <div class="hero-actions"><a class="btn light" href={whatsapp}>WhatsApp Us</a><a class="btn ghost" href="/contact/">Request a Free Quote</a></div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .reviews-hero { min-height: 640px; }
+  .reviews-hero h1 { max-width: 950px; font-size: clamp(2.6rem, 5.5vw, 4.7rem); }
+  .reviews-hero p { max-width: 780px; }
+  .reading-width { max-width: 1000px; }
+  .reviews-content { padding: clamp(40px, 6vw, 76px) 0; background: linear-gradient(180deg, #f4f8ff, #fff 24%, #f7fafc); }
+  .reviews-intro { max-width: 850px; font-size: 1.08rem; }
+  .reviews-intro p, .review-section p, .platform-card p, .reviews-cta p { line-height: 1.85; }
+  .review-section { padding: 48px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 100px; }
+  h2 { font-size: clamp(2rem, 4vw, 3rem); }
+  .review-section a, .platform-card a, .reviews-cta p a { text-decoration: underline; text-underline-offset: 4px; }
+  .review-section a, .platform-card a { color: #175b77; font-weight: 700; }
+  .table-wrap { position: relative; margin-top: 28px; overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: white; }
+  table { width: 100%; border-collapse: collapse; text-align: left; }
+  th, td { padding: 20px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.65; }
+  thead { color: white; background: var(--navy-2); }
+  tbody th { color: var(--green-2); }
+  tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+  td:last-child { min-width: 175px; }
+  ul, ol { padding-left: 24px; }
+  li { margin: 16px 0; line-height: 1.85; }
+  li::marker { color: var(--teal); font-weight: 800; }
+  .platform-sections { display: grid; gap: 22px; margin-top: 48px; }
+  .platform-card { padding: clamp(24px, 4vw, 40px); border: 1px solid var(--line); border-radius: 20px; background: radial-gradient(circle at 100% 0, rgba(43,138,126,.08), transparent 22rem), white; box-shadow: var(--card-shadow); scroll-margin-top: 100px; }
+  .platform-number { display: block; margin-bottom: 18px; color: var(--green-2); font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .platform-card h2 { font-size: clamp(1.9rem, 3vw, 2.5rem); }
+  .platform-link { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; }
+  .review-excerpt { margin: 26px 0; padding: 24px; border-left: 3px solid var(--teal); border-radius: 0 12px 12px 0; background: #f1f7f5; }
+  .review-excerpt blockquote { margin: 0; }
+  .review-excerpt blockquote p { color: var(--ink); font-size: 1.1rem; }
+  .review-excerpt figcaption { color: var(--muted); font-size: .85rem; line-height: 1.8; }
+  .faq-item { padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .faq-item:last-child { border-bottom: 0; padding-bottom: 0; }
+  .faq-item h3 { font-size: clamp(1.45rem, 2.5vw, 1.8rem); margin-bottom: 12px; }
+  .faq-item p { margin-bottom: 0; }
+  .reviews-cta p { max-width: 800px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  @media (max-width: 600px) {
+    .reviews-hero { min-height: auto; padding: 130px 0 64px; }
+    .review-section { padding: 36px 0; }
+    th, td { padding: 14px; }
+    .table-wrap table { min-width: 600px; }
+  }
+</style>

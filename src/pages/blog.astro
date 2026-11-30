@@ -7,11 +7,7 @@ import { services, servicePath } from '@/data/services';
 import BlogCard from '@/components/BlogCard.astro';
 import { articles } from '@/data/blog';
 
-<<<<<<< HEAD
-const topics = ['Marble care and polishing', 'Parquet sanding and varnishing', 'Grouting and wet-area maintenance', 'Wood repair and decking', 'Vinyl flooring planning', 'Singapore home surface maintenance'];
 const heroImage = 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80';
-=======
->>>>>>> umayer
 ---
 
 <BaseLayout image={heroImage} title="Flooring, Marble and Surface Care Blog" description="Helpful guides on flooring, marble, parquet, grouting, wood-care, maintenance and restoration topics for Singapore properties.">
@@ -19,22 +15,16 @@ const heroImage = 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?
     <div class="container hero-copy">
       <div class="eyebrow">Blog</div>
       <h1>Flooring, marble and surface care guides.</h1>
-      <p>Our flooring and surface care guides are being prepared. For advice on your property, explore our services or contact our team.</p>
+      <p>Practical flooring and surface care guides for Singapore properties. Explore our articles for advice on marble, maintenance and restoration.</p>
     </div>
   </section>
   <section class="blog-intro">
     <div class="container">
-<<<<<<< HEAD
-      <SectionHeading eyebrow="Upcoming Guides" title="Flooring and restoration topics." text="We are preparing practical guides on these topics for Singapore property owners." />
-      <div class="grid three">
-        {topics.map((topic) => <article class="topic"><h3>{topic}</h3><p>Guide coming soon. Contact our team for advice on your surface care needs.</p></article>)}
-=======
       <p class="blog-intro-label reveal">OUR BLOG</p>
       <h2 class="reveal">Insights &amp; Updates</h2>
       <p class="blog-intro-subtitle reveal">Expert advice, renovation tips, and the latest news from the world of Pro Surface Works.</p>
       <div class="blog-grid">
         {articles.map((article, index) => <BlogCard article={article} index={index} />)}
->>>>>>> umayer
       </div>
     </div>
   </section>

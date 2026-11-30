@@ -224,6 +224,7 @@ export const navLinks = [
 ];
 
 export const footerQuickLinks = [
+  { href: '/reviews/', label: 'Reviews' },
   { href: '/', label: 'Home' },
   { href: '/services/', label: 'Services' },
   { href: '/projects/', label: 'Projects' },
@@ -235,6 +236,7 @@ export const footerQuickLinks = [
 ];
 
 export const corePages = [
+  { href: '/reviews/', title: 'Pro Surface Works Reviews | Google, Facebook & Trustpilot', description: 'Read what Singapore homeowners and businesses say about Pro Surface Works. Customer reviews from Google, Facebook, and Trustpilot, linked to the original.' },
   { href: '/', title: 'Floor and Marble Restoration Singapore', description: 'Pro Surface Works provides floor and marble restoration in Singapore, including marble polishing, parquet repair, grouting, wood decking and vinyl flooring services.' },
   { href: '/services/', title: 'Floor and Surface Restoration Services Singapore', description: 'Explore Pro Surface Works floor and surface restoration services in Singapore, including marble, grouting, parquet, timber, decking and vinyl flooring.' },
   { href: '/projects/', title: 'Floor Restoration Before and After Singapore', description: 'View Pro Surface Works project examples and before-and-after restoration work for floors, marble, parquet, timber and grouting in Singapore.' },

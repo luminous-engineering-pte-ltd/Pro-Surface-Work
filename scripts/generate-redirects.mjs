@@ -4,9 +4,11 @@ const readJson = async (path) => JSON.parse(await readFile(new URL(path, import.
 const seo = await readJson('../src/data/seo.json');
 const legacy = await readJson('../src/data/redirects.json');
 const copy = await readJson('../src/data/page-copy.json');
+const articles = await readJson('../src/data/blog-definitions.json');
 const pageFiles = await readdir(new URL('../src/pages/', import.meta.url));
 const paths = new Set([
   ...pageFiles.filter((file) => file.endsWith('.astro')).map((file) => file === 'index.astro' ? '/' : `/${file.slice(0, -6)}/`),
+  ...articles.map((article) => `/blog/${article.slug}/`),
   ...Object.values(copy).map((page) => new URL(page.url).pathname)
 ]);
 const redirect = (source, destination) => ({ source, destination: new URL(destination, seo.site).href, statusCode: 301 });

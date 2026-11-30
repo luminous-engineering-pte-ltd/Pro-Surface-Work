@@ -1,9 +1,10 @@
 ---
+import { responsiveImage } from '@/data/images';
 const { article, index = 0 } = Astro.props;
 ---
 <article class="blog-card reveal" style={`--reveal-delay: ${index * 120}ms`}>
   <a href={`/blog/${article.slug}/`} class="blog-card-link">
-    {article.hasImage && <div class="image-wrap"><img src={article.image} alt={article.alt} width="1672" height="941" loading="lazy" /></div>}
+    {article.hasImage && <div class="image-wrap"><img {...responsiveImage(article.image, '(max-width: 640px) calc(100vw - 40px), 510px')} alt={article.alt} loading="lazy" decoding="async" /></div>}
     <div class="blog-card-copy">
       <h3>{article.title}</h3>
       <p>{article.description}</p>

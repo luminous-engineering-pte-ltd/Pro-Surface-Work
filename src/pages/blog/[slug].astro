@@ -11,7 +11,7 @@ const canonical = new URL(`/blog/${article.slug}/`, Astro.site).toString();
 const image = article.hasImage ? new URL(article.image, Astro.site).toString() : undefined;
 const schema = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: article.title, description: article.description, mainEntityOfPage: canonical, ...(image ? { image } : {}) };
 ---
-<BaseLayout title={article.title} description={article.description} canonical={canonical} image={image} schema={schema}>
+<BaseLayout title={article.title} description={article.description} canonical={canonical} image={article.hasImage ? article.image : undefined} schema={schema}>
   <BlogArticle article={article} />
 </BaseLayout>
 

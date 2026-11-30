@@ -4,6 +4,7 @@ import { services, navLinks, servicePath, subServicePath } from '@/data/services
 const moreLinks = [
   { href: '/about/', label: 'About' },
   { href: '/projects/', label: 'Projects' },
+  { href: '/reviews/', label: 'Reviews' },
   { href: '/service-areas/', label: 'Service Areas' },
   { href: '/faq/', label: 'FAQ' },
   { href: '/contact/', label: 'Contact' }
@@ -97,7 +98,7 @@ const isMoreActive = moreLinks.some(({ href }) => Astro.url.pathname.replace(/\/
         <span>More</span><span class="chevron" aria-hidden="true"></span>
       </button>
       <div class="mobile-services mobile-more" id="mobile-more-menu" inert><div class="mobile-services-content">
-        {moreLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+        {moreLinks.map((link) => <a href={link.href} aria-current={Astro.url.pathname.replace(/\/$/, '') === link.href.replace(/\/$/, '') ? 'page' : undefined}>{link.label}</a>)}
       </div></div>
     </div>
     <a class="quote-link mobile" href="/contact/">Get a Quote</a>
@@ -1022,7 +1023,11 @@ const isMoreActive = moreLinks.some(({ href }) => Astro.url.pathname.replace(/\/
     toggle?.setAttribute('aria-expanded', String(open));
   };
   const closeSoon = () => { window.clearTimeout(timer); timer = window.setTimeout(() => setMore(false), 180); };
-  toggle?.addEventListener('click', () => setMore(!more?.classList.contains('is-open')));
+  toggle?.addEventListener('click', (event) => {
+    // Pointer hover may have opened the menu before the click arrives.
+    // Keep it open for mouse clicks; keyboard and touch still toggle it.
+    setMore(hover.matches && event.detail > 0 ? true : !more?.classList.contains('is-open'));
+  });
   more?.addEventListener('pointerenter', (event) => { if (hover.matches && event.pointerType === 'mouse') setMore(true); });
   more?.addEventListener('pointerleave', (event) => { if (hover.matches && event.pointerType === 'mouse') closeSoon(); });
   more?.addEventListener('focusout', (event) => { if (!more.contains(event.relatedTarget as Node | null)) closeSoon(); });

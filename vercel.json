@@ -362,6 +362,26 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/how-often-should-you-polish-marble-floors",
+      "destination": "https://www.prosurfaceworks.com/blog/how-often-should-you-polish-marble-floors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-often-should-you-polish-marble-floors/index.html",
+      "destination": "https://www.prosurfaceworks.com/blog/how-often-should-you-polish-marble-floors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marble-polishing-vs-marble-restoration",
+      "destination": "https://www.prosurfaceworks.com/blog/marble-polishing-vs-marble-restoration/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/marble-polishing-vs-marble-restoration/index.html",
+      "destination": "https://www.prosurfaceworks.com/blog/marble-polishing-vs-marble-restoration/",
+      "statusCode": 301
+    },
+    {
       "source": "/contact",
       "destination": "https://www.prosurfaceworks.com/contact/",
       "statusCode": 301
@@ -389,6 +409,16 @@
     {
       "source": "/projects/index.html",
       "destination": "https://www.prosurfaceworks.com/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reviews",
+      "destination": "https://www.prosurfaceworks.com/reviews/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reviews/index.html",
+      "destination": "https://www.prosurfaceworks.com/reviews/",
       "statusCode": 301
     },
     {

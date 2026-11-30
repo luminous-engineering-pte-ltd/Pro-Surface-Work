@@ -1,4 +1,5 @@
 ---
+import { responsiveImage } from '@/data/images';
 const { article } = Astro.props;
 const escape = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const runs = (paragraph: any) => (paragraph.elements ?? []).map((element: any) => {
@@ -50,7 +51,7 @@ if (listOpen) html += '</ul>';
     <div class="article-inner">
       <a class="back reveal" href="/blog/">← Back to Blog</a>
       <h1 class="reveal">{article.title}</h1>
-      {article.hasImage && <img class="featured reveal" src={article.image} alt={article.alt} width="1672" height="941" />}
+      {article.hasImage && <img class="featured reveal" {...responsiveImage(article.image, '(max-width: 890px) calc(100vw - 40px), 850px')} alt={article.alt} fetchpriority="high" />}
     </div>
   </header>
   <div class="article-inner article-content">

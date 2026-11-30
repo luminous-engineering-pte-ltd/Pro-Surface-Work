@@ -21,10 +21,12 @@ const contentRoutes = new Set();
 const titles = new Set();
 const descriptions = new Set();
 const localLinks = [];
+const navigationLinks = [];
 let redirectPages = 0;
 
 for (const file of files) {
   const html = await readFile(file, 'utf8');
+  assert.ok(!/<<<<<<<|>>>>>>>/.test(html), `${file}: unresolved merge conflict`);
   const route = `/${file.split('/dist/')[1].replace(/index\.html$/, '')}`;
   const tags = [...html.matchAll(/<(?:meta|link|img|a|script)\b[^>]*>/g)].map(([tag]) => ({ tag, ...attributes(tag) }));
   const canonical = tags.filter((tag) => tag.rel === 'canonical');
@@ -47,6 +49,9 @@ for (const file of files) {
     if (image.origin === seo.site) await access(new URL(`../dist${image.pathname}`, import.meta.url));
   }
   assert.equal(Boolean(meta('robots')?.includes('noindex')), seo.noindexPaths.includes(route), `${route}: indexing policy`);
+  if (!seo.noindexPaths.includes(route)) assert.match(meta('robots'), /^index, follow/, `${route}: explicit indexing permission`);
+  assert.match(html, /id="more-menu"[\s\S]*?href="\/reviews\/"/, `${route}: desktop Reviews navigation`);
+  assert.match(html, /id="mobile-more-menu"[\s\S]*?href="\/reviews\/"/, `${route}: mobile Reviews navigation`);
   assert.equal((html.match(/<h1\b/g) ?? []).length, 1, `${route}: one H1`);
   const title = html.match(/<title>([\s\S]*?)<\/title>/)?.[1];
   assert.ok(title, `${route}: title`);
@@ -66,26 +71,44 @@ for (const file of files) {
     assert.equal(service.url, expected, `${route}: service URL`);
   }
   for (const tag of tags) {
+    if (tag.tag.startsWith('<a ') && tag.href) {
+      const url = new URL(tag.href, expected);
+      if (url.origin === seo.site) navigationLinks.push([route, url.pathname]);
+    }
     const value = tag.tag.startsWith('<a ') ? tag.href : tag.src;
     if (value?.startsWith('/') && !value.startsWith('//')) localLinks.push([route, value]);
   }
 }
 
 const xml = await read('dist/sitemap.xml');
-const entries = [...xml.matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod><\/url>/g)];
+const entries = [...xml.matchAll(/<url><loc>(.*?)<\/loc><\/url>/g)];
 const expectedRoutes = [...contentRoutes].filter((route) => !seo.noindexPaths.includes(route));
 assert.equal(entries.length, expectedRoutes.length, 'sitemap must cover all indexable pages');
 const locations = new Set(entries.map(([, loc]) => loc));
 assert.equal(locations.size, entries.length, 'sitemap must not contain duplicate entries');
 for (const route of expectedRoutes) assert.ok(locations.has(new URL(route, seo.site).href), `${route}: missing from sitemap`);
-for (const [, loc, date] of entries) {
+for (const [, loc] of entries) {
   assert.equal(new URL(loc).origin, seo.site, 'sitemap origin');
-  assert.equal(date, seo.lastModified, 'stable lastmod');
-  assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
 }
 const robots = await read('dist/robots.txt');
 assert.ok(robots.includes(`Sitemap: ${seo.site}/sitemap.xml`), 'robots sitemap URL');
 assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots), 'robots must allow crawling');
+assert.match(robots, /User-agent: \*\s+Allow: \//, 'wildcard policy must allow search and AI crawlers');
+assert.ok(!/^Disallow:\s*\S+/m.test(robots), 'no public paths blocked');
+const llms = await read('dist/llms.txt');
+for (const route of expectedRoutes) assert.ok(llms.includes(`](${new URL(route, seo.site).href})`), `${route}: missing from AI page directory`);
+
+// Follow actual HTML anchors from the homepage; sitemap-only URLs are not enough.
+const reachable = new Set(['/']);
+for (const route of reachable) {
+  for (const [source, destination] of navigationLinks) {
+    if (source === route && contentRoutes.has(destination)) reachable.add(destination);
+  }
+}
+for (const route of expectedRoutes) assert.ok(reachable.has(route), `${route}: orphaned page`);
+const reviews = await read('dist/reviews/index.html');
+assert.ok(!/\[VERIFY|\{Embed Review\}/i.test(reviews), 'reviews must not publish editorial placeholders');
+assert.ok(!/"@type":"(?:AggregateRating|Review)"/.test(reviews), 'no unverified review ratings in structured data');
 
 for (const [route, link] of localLinks) {
   const path = new URL(link, seo.site).pathname;
