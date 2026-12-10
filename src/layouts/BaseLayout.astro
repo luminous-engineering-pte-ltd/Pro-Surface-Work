@@ -6,6 +6,7 @@ import '@/styles/global.css';
 import { company } from '@/data/services';
 import seo from '@/data/seo.json';
 import { preloadImage } from '@/data/images';
+import { buildSchema, serializeSchema } from '@/data/schema';
 
 type Props = {
   title: string;
@@ -22,28 +23,7 @@ const pathname = Astro.url.pathname.replace(/\/index\.html$/, '/').replace(/\/?$
 const url = new URL(canonical ?? pathname, Astro.site).href;
 const socialImage = new URL(image, Astro.site).href;
 const noindex = (seo.noindexPaths as string[]).includes(pathname);
-const baseSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  '@id': new URL('/#business', Astro.site).href,
-  name: company.name,
-  url: new URL('/', Astro.site).href,
-  image: new URL('/images/about/pro-surface-works-van.png', Astro.site).href,
-  logo: new URL('/update-Pro.png', Astro.site).href,
-  sameAs: company.socialProfiles,
-  email: company.email,
-  telephone: company.phone,
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: company.streetAddress,
-    postalCode: company.postalCode,
-    addressCountry: 'SG',
-    addressLocality: company.location
-  },
-  areaServed: company.location,
-  priceRange: '$$'
-};
-const schemaItems = [baseSchema, ...(Array.isArray(schema) ? schema : schema ? [schema] : [])];
+const structuredData = buildSchema({ url, title, description, image: socialImage, extra: schema });
 ---
 
 <!doctype html>
@@ -99,7 +79,7 @@ const schemaItems = [baseSchema, ...(Array.isArray(schema) ? schema : schema ? [
     <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-v20-latin.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-v21-latin.woff2" crossorigin />
     {image.startsWith('https://images.unsplash.com/') && <link rel="preconnect" href="https://images.unsplash.com" />}
-    <script type="application/ld+json" set:html={JSON.stringify(schemaItems.length === 1 ? schemaItems[0] : schemaItems)} />
+    <script type="application/ld+json" set:html={serializeSchema(structuredData)} />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->

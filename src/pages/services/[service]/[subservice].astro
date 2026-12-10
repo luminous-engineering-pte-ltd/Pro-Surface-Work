@@ -34,29 +34,7 @@ const breadcrumbItems = [
   { href: servicePath(service), label: service.title },
   { href: pageUrl, label: subService.title }
 ];
-const schema = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: subService.title,
-    serviceType: subService.primaryKeyword,
-    provider: { '@id': new URL('/#business', Astro.site).href },
-    areaServed: 'Singapore',
-    url: new URL(pageUrl, Astro.site).toString(),
-    description: page.description
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: breadcrumbItems.map((item, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: item.label,
-      item: new URL(item.href, Astro.site).toString()
-    }))
-  },
-  faqSchema(page)
-].filter(Boolean);
+const schema = faqSchema(page);
 const heading = page.intro.find((block) => block.kind === 'heading')?.text;
 const introParagraphs = page.intro.filter((block) => block.kind === 'paragraph');
 const recentWorks = recentWorksForPage(subService.slug);

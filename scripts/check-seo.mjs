@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir, access } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, relative, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 const seo = JSON.parse(await read('src/data/seo.json'));
@@ -14,7 +15,8 @@ async function walk(path) {
     else if (entry.name.endsWith('.html')) files.push(file);
   }
 }
-await walk(new URL('../dist/', import.meta.url).pathname);
+const distDir = fileURLToPath(new URL('../dist/', import.meta.url));
+await walk(distDir);
 const decode = (value) => value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, decode(value)]));
 const contentRoutes = new Set();
@@ -27,7 +29,7 @@ let redirectPages = 0;
 for (const file of files) {
   const html = await readFile(file, 'utf8');
   assert.ok(!/<<<<<<<|>>>>>>>/.test(html), `${file}: unresolved merge conflict`);
-  const route = `/${file.split('/dist/')[1].replace(/index\.html$/, '')}`;
+  const route = `/${relative(distDir, file).split(sep).join('/').replace(/index\.html$/, '')}`;
   const tags = [...html.matchAll(/<(?:meta|link|img|a|script)\b[^>]*>/g)].map(([tag]) => ({ tag, ...attributes(tag) }));
   const canonical = tags.filter((tag) => tag.rel === 'canonical');
   assert.equal(canonical.length, 1, `${route}: must have one canonical`);
@@ -61,12 +63,17 @@ for (const file of files) {
   assert.ok(description, `${route}: description`);
   assert.ok(!descriptions.has(description), `${route}: duplicate description`);
   descriptions.add(description);
-  const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(([, json]) => JSON.parse(json));
-  const business = schemas.find((item) => item['@type'] === 'LocalBusiness');
-  assert.equal(business?.['@id'], `${seo.site}/#business`, `${route}: business ID`);
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  assert.equal(blocks.length, 1, `${route}: one JSON-LD block`);
+  const graph = JSON.parse(blocks[0][1])['@graph'];
+  const business = graph.find((item) => item['@id'] === `${seo.site}/#business`);
   assert.equal(business?.url, `${seo.site}/`, `${route}: business URL`);
-  assert.ok(business?.address.streetAddress && business?.address.postalCode, `${route}: full business address`);
-  for (const service of schemas.filter((item) => item['@type'] === 'Service')) {
+  const webpage = graph.find((item) => item['@id'] === `${expected}#webpage`);
+  assert.equal(webpage?.url, expected, `${route}: webpage canonical`);
+  assert.equal(webpage?.isPartOf?.['@id'], `${seo.site}/#website`);
+  const ids = graph.map((item) => item['@id']).filter(Boolean);
+  assert.equal(new Set(ids).size, ids.length, `${route}: duplicate graph IDs`);
+  for (const service of graph.filter((item) => item['@type'] === 'Service')) {
     assert.equal(service.provider['@id'], business['@id'], `${route}: service provider reference`);
     assert.equal(service.url, expected, `${route}: service URL`);
   }

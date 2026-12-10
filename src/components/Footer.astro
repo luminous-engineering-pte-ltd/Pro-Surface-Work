@@ -2,6 +2,7 @@
 import { responsiveImage } from '@/data/images';
 import { company, footerQuickLinks, services, servicePath } from '@/data/services';
 
+const copyrightYear = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Singapore', year: 'numeric' }).format(new Date());
 const mapUrl = 'https://maps.app.goo.gl/uhdDV3wg1tBqHB6R8';
 const mapEmbedUrl = 'https://www.google.com/maps?q=Pro%20Surface%20Works%2C%2014%20Roberts%20Ln%2C%20Singapore%20218293&ll=1.3105546,103.8537588&z=17&output=embed';
 ---
@@ -104,7 +105,11 @@ const mapEmbedUrl = 'https://www.google.com/maps?q=Pro%20Surface%20Works%2C%2014
       </a>
     </div>
   </div>
-  <div class="container footer-bottom">&copy; 2026 Pro Surface Works. All rights reserved.</div>
+  <div class="container footer-bottom">&copy; <span id="copyright-year">{copyrightYear}</span> Pro Surface Works. UEN 53536999M. All rights reserved.</div>
+  <script>
+    const year = document.getElementById('copyright-year');
+    if (year) year.textContent = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Singapore', year: 'numeric' }).format(new Date());
+  </script>
 </footer>
 
 <style>
@@ -429,6 +434,12 @@ const mapEmbedUrl = 'https://www.google.com/maps?q=Pro%20Surface%20Works%2C%2014
   .map-link:focus-visible iframe {
     filter: saturate(1) contrast(1.04);
     transform: scale(1.045);
+  }
+
+  .footer-bottom #copyright-year {
+    display: inline;
+    color: inherit;
+    margin: 0;
   }
 
   .footer-bottom {
