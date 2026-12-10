@@ -15,6 +15,17 @@ const schema = {
   })))
 };
 
+function answerParts(answer: string) {
+  const label = "ACRA's BizFile portal";
+  const index = answer.indexOf(label);
+  if (index === -1) return inlineContentParts(answer);
+  return [
+    { text: answer.slice(0, index) },
+    { text: label, href: 'https://www.bizfile.gov.sg/' },
+    { text: answer.slice(index + label.length) }
+  ];
+}
+
 const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
 ---
 
@@ -41,7 +52,7 @@ const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, 
           {group.items.map(({ question, answer }, index) => (
             <details open={groupIndex === 0 && index === 0}>
               <summary>{question}</summary>
-              <p>{inlineContentParts(answer).map((part) => part.href ? <a href={part.href}>{part.text}</a> : part.text)}</p>
+              <p>{answerParts(answer).map((part) => part.href ? <a href={part.href} target={part.href === 'https://www.bizfile.gov.sg/' ? '_blank' : undefined} rel={part.href === 'https://www.bizfile.gov.sg/' ? 'noopener noreferrer' : undefined}>{part.text}</a> : part.text)}</p>
             </details>
           ))}
         </div>

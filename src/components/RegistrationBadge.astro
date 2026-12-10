@@ -1,0 +1,21 @@
+<div class="container registration-trust">
+    <p class="registration-badge">
+      <svg class="registration-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M12 3 4.5 6v5.5c0 4.3 3.1 7.6 7.5 9.5 4.4-1.9 7.5-5.2 7.5-9.5V6L12 3Z" />
+        <path d="m8.5 11.8 2.3 2.3 4.7-4.7" />
+      </svg>
+      <span>Registered business in Singapore · <span class="registration-uen">UEN <strong>53536999M</strong></span></span>
+    </p>
+  </div>
+
+<style>
+  .registration-trust { display: flex; justify-content: center; padding-block: clamp(36px, 4vw, 52px); }
+  .registration-badge { display: flex; align-items: center; gap: 12px; max-width: 100%; margin: 0; padding: 18px 26px; border: 1px solid rgba(82, 139, 192, .22); border-radius: 18px; background: linear-gradient(120deg, #f3f9ff, #e8f3ff 55%, #f1f8ff); box-shadow: 0 8px 24px rgba(29, 78, 130, .07), inset 0 1px 0 rgba(255, 255, 255, .9); color: var(--navy); font-size: 21px; line-height: 1.6; text-align: center; }
+  .registration-shield { flex: 0 0 25px; width: 25px; height: 25px; color: #46749c; }
+  .registration-uen { white-space: nowrap; }
+  .registration-badge strong { font-weight: 800; }
+  @media (max-width: 600px) {
+    .registration-badge { gap: 10px; padding: 15px 16px; border-radius: 15px; font-size: 17px; }
+    .registration-shield { flex-basis: 23px; width: 23px; height: 23px; }
+  }
+</style>

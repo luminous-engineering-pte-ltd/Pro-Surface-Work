@@ -1,6 +1,7 @@
 ---
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import RegistrationBadge from '@/components/RegistrationBadge.astro';
 import { company, services } from '@/data/services';
 const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1800&q=80';
 ---
@@ -13,6 +14,7 @@ const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?
       <p>Share the surface type, current condition and photos so Pro Surface Works can recommend the right service.</p>
     </div>
   </section>
+  <RegistrationBadge />
   <section class="section">
     <div class="container contact-grid">
       <form class="contact-form" aria-label="Quote request form">
