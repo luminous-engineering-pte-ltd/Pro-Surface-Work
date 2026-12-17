@@ -35,6 +35,7 @@ redirects.push({
 // Commit this generated file: Vercel reads project configuration before build.
 await writeFile(new URL('../vercel.json', import.meta.url), `${JSON.stringify({
   $schema: 'https://openapi.vercel.sh/vercel.json',
+  functions: { 'api/contact.js': { maxDuration: 60 } },
   headers: [
     {
       source: '/optimized/:path*',

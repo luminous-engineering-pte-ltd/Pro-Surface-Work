@@ -17,7 +17,7 @@ const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?
   <RegistrationBadge />
   <section class="section">
     <div class="container contact-grid">
-      <form class="contact-form" aria-label="Quote request form">
+      <form class="contact-form" aria-label="Quote request form" action="/api/contact" method="post">
         <label>Full Name<input name="name" autocomplete="name" required /></label>
         <label>Email Address<input name="email" type="email" autocomplete="email" required /></label>
         <label>Phone / WhatsApp<input name="phone" autocomplete="tel" required /></label>
@@ -27,7 +27,9 @@ const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?
         <label>Approximate Floor / Surface Area<input name="area" placeholder="e.g. 500 sq ft" /></label>
         <label>Preferred Date<input name="date" type="date" /></label>
         <label class="full">Message<textarea name="message" rows="6"></textarea></label>
+        <label class="spam-trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
         <button class="btn primary full" type="submit">Request a Free Quote</button>
+        <p class="form-status full" role="status" aria-live="polite" hidden></p>
       </form>
       <aside class="contact-info">
         <div class="eyebrow">Contact Information</div>
@@ -42,7 +44,49 @@ const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?
   </section>
 </BaseLayout>
 
+<script>
+  const form = document.querySelector<HTMLFormElement>('.contact-form');
+  const status = form?.querySelector<HTMLElement>('.form-status');
+  const button = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+  const limits = { name: 120, email: 254, phone: 60, surface: 200, area: 100, message: 5000 };
+  for (const [name, limit] of Object.entries(limits)) {
+    const field = form?.elements.namedItem(name);
+    if (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) field.maxLength = limit;
+  }
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!status || !button || button.disabled || !form.reportValidity()) return;
+    button.disabled = true;
+    form.setAttribute('aria-busy', 'true');
+    status.hidden = false;
+    status.textContent = 'Sending your enquiry…';
+    status.dataset.state = 'sending';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        signal: AbortSignal.timeout(45000),
+      });
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) throw new Error();
+      status.textContent = 'Thank you. Your enquiry has been accepted by our email service. We will be in touch soon.';
+      status.dataset.state = 'success';
+      form.reset();
+    } catch {
+      status.textContent = 'We could not confirm your enquiry was sent. Your details are still here. Please try again or contact support@prosurfaceworks.com or WhatsApp.';
+      status.dataset.state = 'error';
+    } finally {
+      button.disabled = false;
+      form.removeAttribute('aria-busy');
+    }
+  });
+</script>
+
 <style>
+  .spam-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .form-status { margin: 0; }
+  .form-status[data-state="error"] { color: #a51b1b; }
+  button:disabled { opacity: .65; cursor: wait; }
   .slim { min-height: 62vh; align-items: center; padding: 118px 0 90px; }
   .section {
     background:
