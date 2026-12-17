@@ -661,6 +661,10 @@ p {
   background: rgba(255, 255, 255, 0.14);
 }
 
+.service-hero .hero-actions .btn.email-cta::after {
+  content: "\2709";
+}
+
 .service-hero .hero-actions .btn.ghost:hover,
 .service-hero .hero-actions .btn.ghost:focus-visible {
   color: var(--white);

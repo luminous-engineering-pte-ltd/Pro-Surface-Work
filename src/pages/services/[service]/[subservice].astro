@@ -1,9 +1,8 @@
 ---
-import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AboutProSurfaceWorks from '@/components/AboutProSurfaceWorks.astro';
 import OurRecentWorks from '@/components/OurRecentWorks.astro';
-import Breadcrumb from '@/components/Breadcrumb.astro';
+import ServiceHero from '@/components/ServiceHero.astro';
 import DocumentSections from '@/components/DocumentSections.astro';
 import ServiceCard from '@/components/ServiceCard.astro';
 import { pageCopy, faqSchema } from '@/data/pageCopy';
@@ -27,13 +26,6 @@ const related = subService.related
   .map((slug) => findSubServiceBySlug(slug) ?? (services.find((item) => item.slug === slug) ? { service: services.find((item) => item.slug === slug)!, subService: undefined } : undefined))
   .filter(Boolean)
   .slice(0, 3);
-const pageUrl = subServicePath(service, subService);
-const breadcrumbItems = [
-  { href: '/', label: 'Home' },
-  { href: '/services/', label: 'Services' },
-  { href: servicePath(service), label: service.title },
-  { href: pageUrl, label: subService.title }
-];
 const schema = faqSchema(page);
 const heading = page.intro.find((block) => block.kind === 'heading')?.text;
 const introParagraphs = page.intro.filter((block) => block.kind === 'paragraph');
@@ -41,20 +33,7 @@ const recentWorks = recentWorksForPage(subService.slug);
 ---
 
 <BaseLayout title={page.title} description={page.description} image={service.image} schema={schema}>
-  <section class="hero service-hero" style={heroStyle(service.image)}>
-    <div class="container hero-copy">
-      <Breadcrumb items={breadcrumbItems} />
-      <div class="eyebrow">{service.title}</div>
-      <h1>{heading}</h1>
-      <div class="hero-description">
-        {introParagraphs.map((block) => <p>{block.text}</p>)}
-      </div>
-      <div class="hero-actions">
-        <a class="btn light" href="/contact/">Request a Free Assessment</a>
-        <a class="btn ghost" href={servicePath(service)}>Back to {service.title}</a>
-      </div>
-    </div>
-  </section>
+  <ServiceHero image={service.image} eyebrow={service.title} heading={heading} paragraphs={introParagraphs.map((block) => block.text)} />
 
   <DocumentSections page={page}>
     <OurRecentWorks slot="before-faq" projects={recentWorks} />
@@ -80,9 +59,6 @@ const recentWorks = recentWorksForPage(subService.slug);
 </BaseLayout>
 
 <style>
-  .service-hero { min-height: 68vh; padding: 118px 0 76px; }
-  .hero-description { max-width: 720px; display: grid; gap: 10px; margin-top: 20px; }
-  .hero-description p { margin: 0; line-height: 1.72; }
   .related-section {
     background:
       radial-gradient(circle at 84% 10%, rgba(183,155,99,.06), transparent 22rem),
@@ -90,5 +66,4 @@ const recentWorks = recentWorksForPage(subService.slug);
   }
   .related-heading { margin-bottom: 30px; }
   .related-heading h2 { margin: 8px 0 0; font-size: clamp(2rem, 3vw, 3rem); }
-  @media (max-width: 520px) { .service-hero { min-height: auto; padding: 112px 0 64px; } }
 </style>

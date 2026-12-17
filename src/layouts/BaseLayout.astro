@@ -2,6 +2,7 @@
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import WhatsAppButton from '@/components/WhatsAppButton.astro';
+import GoogleReviewsBadge from '@/components/GoogleReviewsBadge.astro';
 import '@/styles/global.css';
 import { company } from '@/data/services';
 import seo from '@/data/seo.json';
@@ -78,6 +79,7 @@ const structuredData = buildSchema({ url, title, description, image: socialImage
     </main>
     <Footer />
     <WhatsAppButton />
+    <GoogleReviewsBadge />
     <script>
       const header = document.querySelector('.site-header');
       const setHeader = () => header?.classList.toggle('is-scrolled', window.scrollY > 16);

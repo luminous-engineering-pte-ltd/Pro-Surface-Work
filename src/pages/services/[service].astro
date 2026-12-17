@@ -1,13 +1,12 @@
 ---
-import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AboutProSurfaceWorks from '@/components/AboutProSurfaceWorks.astro';
 import OurRecentWorks from '@/components/OurRecentWorks.astro';
-import Breadcrumb from '@/components/Breadcrumb.astro';
+import ServiceHero from '@/components/ServiceHero.astro';
 import DocumentSections from '@/components/DocumentSections.astro';
 import { pageCopy, faqSchema } from '@/data/pageCopy';
 import { recentWorksForPage } from '@/data/recentWorks';
-import { services, servicePath, type ServiceCategory } from '@/data/services';
+import { services, type ServiceCategory } from '@/data/services';
 
 export function getStaticPaths() {
   return services.map((service) => ({ params: { service: service.slug }, props: { service } }));
@@ -15,12 +14,6 @@ export function getStaticPaths() {
 
 const { service } = Astro.props as { service: ServiceCategory };
 const page = pageCopy[service.slug];
-const pageUrl = servicePath(service);
-const breadcrumbItems = [
-  { href: '/', label: 'Home' },
-  { href: '/services/', label: 'Services' },
-  { href: pageUrl, label: service.title }
-];
 const schema = faqSchema(page);
 const heading = page.intro.find((block) => block.kind === 'heading')?.text;
 const introParagraphs = page.intro.filter((block) => block.kind === 'paragraph');
@@ -28,26 +21,9 @@ const recentWorks = recentWorksForPage(service.slug);
 ---
 
 <BaseLayout title={page.title} description={page.description} image={service.image} schema={schema}>
-  <section class="hero service-hero" style={heroStyle(service.image)}>
-    <div class="container hero-copy">
-      <Breadcrumb items={breadcrumbItems} />
-      <div class="eyebrow">{service.title}</div>
-      <h1>{heading}</h1>
-      <div class="hero-description">
-        {introParagraphs.map((block) => <p>{block.text}</p>)}
-      </div>
-      <div class="hero-actions"><a class="btn light" href="/contact/">Request a Free Assessment</a></div>
-    </div>
-  </section>
+  <ServiceHero image={service.image} eyebrow={service.title} heading={heading} paragraphs={introParagraphs.map((block) => block.text)} />
   <DocumentSections page={page}>
     <OurRecentWorks slot="before-faq" projects={recentWorks} />
   </DocumentSections>
   <AboutProSurfaceWorks />
 </BaseLayout>
-
-<style>
-  .service-hero { min-height: 68vh; padding: 118px 0 76px; }
-  .hero-description { max-width: 720px; display: grid; gap: 10px; margin-top: 20px; }
-  .hero-description p { margin: 0; line-height: 1.72; }
-  @media (max-width: 520px) { .service-hero { min-height: auto; padding: 112px 0 64px; } }
-</style>

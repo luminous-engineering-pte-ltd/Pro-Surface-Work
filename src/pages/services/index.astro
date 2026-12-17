@@ -1,5 +1,5 @@
 ---
-import { heroStyle } from '@/data/images';
+import ServiceHero from '@/components/ServiceHero.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AboutProSurfaceWorks from '@/components/AboutProSurfaceWorks.astro';
 import DocumentSections from '@/components/DocumentSections.astro';
@@ -13,13 +13,7 @@ const lead = page.intro.find((block) => block.kind === 'paragraph')?.text;
 ---
 
 <BaseLayout title={page.title} description={page.description} image={heroImage}>
-  <section class="hero document-hero" style={heroStyle(heroImage)}>
-    <div class="container hero-copy">
-      <div class="eyebrow">Services</div>
-      <h1>{heading}</h1>
-      <p>{lead}</p>
-    </div>
-  </section>
+  <ServiceHero image={heroImage} eyebrow="Services" heading={heading} paragraphs={[lead]} overview />
   <section class="section intro-section">
     <div class="container intro-copy">
       {page.intro.filter((block) => block.kind === 'paragraph').slice(1).map((block) => <p>{block.text}</p>)}
@@ -31,7 +25,6 @@ const lead = page.intro.find((block) => block.kind === 'paragraph')?.text;
 </BaseLayout>
 
 <style>
-  .document-hero { min-height: 62vh; }
   .intro-section {
     background:
       radial-gradient(circle at 88% 16%, rgba(124,58,237,.1), transparent 22rem),
