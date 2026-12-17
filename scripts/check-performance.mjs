@@ -28,7 +28,7 @@ for (const path of files) {
   assert.ok(!html.includes('fonts.googleapis.com'), `${path}: fonts must not require a remote stylesheet`);
   assert.ok(!/<link\b[^>]*rel="stylesheet"/.test(html), `${path}: critical CSS should be inlined`);
   assert.match(html, /<link[^>]*as="image"[^>]*fetchpriority="high"/, `${path}: hero must be preloaded at high priority`);
-  assert.ok(html.includes('GTM-TVGXN4NW') && html.includes('window.dataLayer'), `${path}: analytics must remain enabled`);
+  assert.ok(html.includes('GTM-KV9NLK8V') && html.includes('window.dataLayer'), `${path}: analytics must remain enabled`);
   for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) {
     assert.match(tag, /\bwidth="\d+"/, `${path}: image width missing`);
     assert.match(tag, /\bheight="\d+"/, `${path}: image height missing`);

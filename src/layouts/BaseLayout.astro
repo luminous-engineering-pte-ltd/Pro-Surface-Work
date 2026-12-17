@@ -29,28 +29,15 @@ const structuredData = buildSchema({ url, title, description, image: socialImage
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
     <!-- Google Tag Manager -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KV9NLK8V"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-      // Keep events queued immediately; let the page's critical resources load
-      // before downloading analytics and processing its third-party scripts.
-      window.addEventListener('load', () => {
-        const loadAnalytics = () => {
-          const script = document.createElement('script');
-          script.async = true;
-          script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TVGXN4NW';
-          document.head.appendChild(script);
-        };
-        if ('requestIdleCallback' in window) {
-          window.requestIdleCallback(loadAnalytics, { timeout: 1000 });
-        } else {
-          loadAnalytics();
-        }
-      }, { once: true });
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
     </script>
     <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="5pdvZTQLGPZbjaQ1FirtmW729GufOktephexgE2kNYU" />
     <title>{pageTitle}</title>
@@ -83,7 +70,7 @@ const structuredData = buildSchema({ url, title, description, image: socialImage
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVGXN4NW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KV9NLK8V" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <Header />
     <main>
