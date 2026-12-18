@@ -662,7 +662,18 @@ p {
 }
 
 .service-hero .hero-actions .btn.email-cta::after {
-  content: "\2709";
+  content: none;
+}
+
+.service-hero .email-icon {
+  width: 1.28rem;
+  height: 1.28rem;
+  flex: 0 0 auto;
+  transition: transform 260ms var(--ease-premium);
+}
+
+.service-hero .email-cta:is(:hover, :focus-visible) .email-icon {
+  transform: translateX(4px);
 }
 
 .service-hero .hero-actions .btn.ghost:hover,
@@ -913,21 +924,32 @@ details dl {
   }
 
   .service-hero .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     align-items: stretch;
-    max-width: 330px;
+    gap: clamp(6px, 2vw, 10px);
+    max-width: 390px;
   }
 
   .service-hero .hero-actions .btn {
-    min-height: 50px;
+    min-height: 48px;
+    min-width: 0;
     width: 100%;
-    padding: 13px 16px;
-    white-space: normal;
+    gap: clamp(5px, 1.5vw, 8px);
+    padding: 12px clamp(8px, 2vw, 12px);
+    font-size: clamp(0.75rem, 3.4vw, 0.9rem);
+    white-space: nowrap;
   }
 
   .service-hero .hero-actions .btn::after {
     width: 1.16rem;
     height: 1.16rem;
     font-size: 0.78rem;
+  }
+
+  .service-hero .email-icon {
+    width: 1.16rem;
+    height: 1.16rem;
   }
 
   .home-hero .hero-actions .btn {

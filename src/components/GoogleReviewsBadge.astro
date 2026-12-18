@@ -137,14 +137,14 @@ const isFresh = Date.now() < Date.parse(expiresAt);
     .google-reviews-float {
       left: max(12px, env(safe-area-inset-left));
       bottom: max(18px, env(safe-area-inset-bottom));
-      width: 224px;
+      width: 204px;
       max-width: calc(100vw - 96px);
     }
-    .google-reviews-badge { padding: 12px; min-height: 72px; gap: 10px; grid-template-columns: 38px minmax(0, 1fr); border-radius: 17px; }
-    .badge-logo { width: 38px; height: 38px; border-radius: 12px; }
-    .google-reviews-badge img { width: 25px; height: 25px; }
+    .google-reviews-badge { padding: 10px; min-height: 64px; gap: 8px; grid-template-columns: 34px minmax(0, 1fr); border-radius: 17px; }
+    .badge-logo { width: 34px; height: 34px; border-radius: 12px; }
+    .google-reviews-badge img { width: 23px; height: 23px; }
     .badge-heading { font-size: 11px; }
-    .badge-detail strong { font-size: 20px; }
+    .badge-detail strong { font-size: 18px; }
     :global(body:has(input:focus, textarea:focus, select:focus)) .google-reviews-float { visibility: hidden; }
   }
 
