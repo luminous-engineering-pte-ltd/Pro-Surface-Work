@@ -1,4 +1,5 @@
 ---
+import CTAIcon from '@/components/CTAIcon.astro';
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AboutProSurfaceWorks from '@/components/AboutProSurfaceWorks.astro';
@@ -18,8 +19,8 @@ const heroImage = '/images/home-banner.jpeg';
       <h1>Floor, Marble &amp; Parquet Polishing and Restoration Services in Singapore</h1>
       <p>Pro Surface Works specialises in professional floor polishing, marble polishing, parquet polishing and repair, wood sanding and varnishing, tile regrouting, and complete surface restoration services for residential and commercial properties across Singapore—all delivered by our dedicated in-house team.</p>
       <div class="hero-actions">
-        <a class="btn light" href="/contact/">Get a Free Quote</a>
-        <a class="btn ghost" href="/services/">Explore Services</a>
+        <a class="btn light quote-cta" href="/contact/">Get a Free Quote <CTAIcon name="clipboard-pen-line" /></a>
+        <a class="btn email-cta" href="mailto:support@prosurfaceworks.com"><CTAIcon name="mail" /> Email Us</a>
       </div>
     </div>
   </section>

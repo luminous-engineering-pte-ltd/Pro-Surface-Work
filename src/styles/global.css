@@ -358,12 +358,13 @@ p {
 
 .hero {
   position: relative;
-  min-height: 92vh;
+  --compact-hero-height: 56vh;
+  min-height: 84vh;
   display: grid;
   align-items: end;
   color: var(--white);
   isolation: isolate;
-  padding: 140px 0 72px;
+  padding: 124px 0 60px;
   overflow: hidden;
 }
 
@@ -425,7 +426,7 @@ p {
 .home-hero {
   min-height: auto;
   align-items: center;
-  padding: clamp(128px, 16vh, 178px) 0 clamp(80px, 11vh, 120px);
+  padding: clamp(116px, 14vh, 156px) 0 clamp(64px, 9vh, 100px);
   background-color: var(--navy);
 }
 
@@ -559,7 +560,7 @@ p {
 
 .service-hero .hero-actions {
   gap: 14px;
-  margin-top: 34px;
+  margin-top: 28px;
 }
 
 .service-hero .hero-actions .btn {
@@ -661,21 +662,6 @@ p {
   background: rgba(255, 255, 255, 0.14);
 }
 
-.service-hero .hero-actions .btn.email-cta::after {
-  content: none;
-}
-
-.service-hero .email-icon {
-  width: 1.28rem;
-  height: 1.28rem;
-  flex: 0 0 auto;
-  transition: transform 260ms var(--ease-premium);
-}
-
-.service-hero .email-cta:is(:hover, :focus-visible) .email-icon {
-  transform: translateX(4px);
-}
-
 .service-hero .hero-actions .btn.ghost:hover,
 .service-hero .hero-actions .btn.ghost:focus-visible {
   color: var(--white);
@@ -686,6 +672,65 @@ p {
     0 20px 46px rgba(6, 182, 212, 0.18),
     0 0 0 1px rgba(125, 211, 252, 0.22) inset;
 }
+
+/* Shared email treatment and outlined CTA icons. */
+.btn.quote-cta {
+  display: inline-flex;
+}
+
+.btn.email-cta,
+.hero .hero-actions .btn.email-cta {
+  color: #fff;
+  border: 1px solid rgba(142, 159, 205, .8);
+  border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  gap: 10px;
+  background: linear-gradient(115deg, #136a77 0%, #51418e 100%);
+  box-shadow: 0 8px 22px rgba(19, 42, 67, .24), inset 0 1px 0 rgba(255, 255, 255, .18);
+  transition: transform 300ms var(--ease-premium), border-color 300ms ease, filter 300ms ease, box-shadow 300ms var(--ease-premium);
+}
+
+.btn.email-cta:is(:hover, :focus-visible),
+.hero .hero-actions .btn.email-cta:is(:hover, :focus-visible) {
+  color: #fff;
+  border-color: rgba(172, 188, 229, .9);
+  filter: brightness(1.1);
+  box-shadow: 0 12px 28px rgba(19, 42, 67, .3), 0 0 18px rgba(104, 133, 192, .2), inset 0 1px 0 rgba(255, 255, 255, .24);
+  transform: translateY(-2px);
+}
+
+.hero .hero-actions .btn.email-cta::before {
+  content: none;
+}
+
+.btn.email-cta .cta-icon {
+  width: 18px;
+  height: 18px;
+  transition: transform 300ms var(--ease-premium);
+}
+
+.btn.email-cta:is(:hover, :focus-visible) .cta-icon {
+  transform: translateY(-1px);
+}
+
+:is(.home-hero, .service-hero) .hero-actions .btn:is(.quote-cta, .email-cta)::after {
+  content: none;
+}
+
+.btn .cta-icon {
+  display: block;
+  width: 1.28rem;
+  height: 1.28rem;
+  flex: 0 0 auto;
+  transition: transform 260ms var(--ease-premium);
+}
+
+.btn:is(:hover, :focus-visible) .cta-icon {
+  transform: translateX(3px);
+}
+
+.hero .hero-actions { margin-top: 28px; }
 
 @keyframes hero-drift {
   from {
@@ -855,13 +900,14 @@ details dl {
   }
 
   .hero {
-    min-height: 86vh;
-    padding-top: 120px;
+    --compact-hero-height: 52vh;
+    min-height: 78vh;
+    padding: 108px 0 52px;
   }
 
   .home-hero {
     align-items: start;
-    padding: 122px 0 70px;
+    padding: 110px 0 58px;
   }
 
   .home-hero h1 {
@@ -871,6 +917,12 @@ details dl {
 }
 
 @media (max-width: 520px) {
+  .hero {
+    --compact-hero-height: auto;
+    min-height: auto;
+    padding: 104px 0 48px;
+  }
+
   .container {
     width: calc(100% - 28px);
   }
@@ -886,7 +938,7 @@ details dl {
   }
 
   .home-hero {
-    padding: 112px 0 56px;
+    padding: 104px 0 46px;
   }
 
   .home-hero::before {
@@ -947,7 +999,7 @@ details dl {
     font-size: 0.78rem;
   }
 
-  .service-hero .email-icon {
+  .btn .cta-icon {
     width: 1.16rem;
     height: 1.16rem;
   }
@@ -969,13 +1021,13 @@ details dl {
   }
 
   .home-hero {
-    padding-bottom: 68px;
+    padding-bottom: 54px;
   }
 }
 
 @media (max-width: 360px) {
   .home-hero {
-    padding: 124px 0 70px;
+    padding: 110px 0 56px;
   }
 
   .home-hero .hero-copy {

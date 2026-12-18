@@ -1,4 +1,5 @@
 ---
+import CTAIcon from '@/components/CTAIcon.astro';
 import { heroStyle } from '@/data/images';
 
 type Props = {
@@ -22,24 +23,21 @@ const { image, eyebrow, heading, paragraphs, overview = false } = Astro.props;
       </div>
     )}
     <div class="hero-actions">
-      <a class="btn light" href="/contact/">Get a Free Quote</a>
-      <a class="btn ghost email-cta" href="mailto:support@prosurfaceworks.com">
-        Email Us
-        <svg class="email-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-          <rect width="20" height="16" x="2" y="4" rx="2" />
-          <path d="m22 7-8.991 5.727a1.94 1.94 0 0 1-2.009 0L2 7" />
-        </svg>
-      </a>
+      <a class="btn light quote-cta" href="/contact/">Get a Free Quote <CTAIcon name="clipboard-pen-line" /></a>
+      <a class="btn email-cta" href="mailto:support@prosurfaceworks.com"><CTAIcon name="mail" /> Email Us</a>
     </div>
   </div>
 </section>
 
 <style>
-  .service-hero:not(.service-overview) { min-height: 68vh; padding: 118px 0 76px; }
-  .service-overview { min-height: 62vh; }
-  .hero-description { max-width: 720px; display: grid; gap: 10px; margin-top: 20px; }
+  .service-hero:not(.service-overview) { min-height: 62vh; padding: 110px 0 64px; }
+  .service-overview { min-height: var(--compact-hero-height); }
+  .hero-description { max-width: 720px; display: grid; gap: 8px; margin-top: 16px; }
   .hero-description p { margin: 0; line-height: 1.72; }
+  @media (min-width: 521px) and (max-width: 900px) {
+    .service-hero:not(.service-overview) { min-height: 58vh; padding: 108px 0 56px; }
+  }
   @media (max-width: 520px) {
-    .service-hero:not(.service-overview) { min-height: auto; padding: 112px 0 64px; }
+    .service-hero:not(.service-overview) { min-height: auto; padding: 104px 0 52px; }
   }
 </style>

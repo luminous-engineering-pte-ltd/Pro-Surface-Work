@@ -70,7 +70,7 @@ const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, 
 </BaseLayout>
 
 <style>
-  .slim { min-height: 62vh; }
+  .slim { min-height: var(--compact-hero-height); }
   .faq-nav { background: linear-gradient(135deg, rgba(239,246,255,.92), rgba(240,253,250,.88)); border-bottom: 1px solid rgba(37, 99, 235, 0.1); backdrop-filter: blur(14px); }
   .faq-nav-inner { display: flex; flex-wrap: wrap; gap: 10px 22px; padding-block: 24px; }
   .faq-nav a { border: 1px solid rgba(37, 99, 235, 0.14); border-radius: 999px; padding: 9px 12px; color: #1d4ed8; background: rgba(255, 255, 255, 0.56); font-size: .9rem; font-weight: 800; }

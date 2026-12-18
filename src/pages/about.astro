@@ -27,7 +27,7 @@ const lead = page.intro.find((block) => block.kind === 'paragraph')?.text;
 </BaseLayout>
 
 <style>
-  .document-hero { min-height: 62vh; }
+  .document-hero { min-height: var(--compact-hero-height); }
   .intro-section {
     background:
       radial-gradient(circle at 12% 18%, rgba(37,99,235,.11), transparent 22rem),

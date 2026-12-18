@@ -40,7 +40,7 @@ const heroImage = 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?
 </BaseLayout>
 
 <style>
-  .slim { min-height: 62vh; }
+  .slim { min-height: var(--compact-hero-height); }
   .blog-intro { position: relative; isolation: isolate; overflow: hidden; color: var(--ink); text-align: center; padding: clamp(78px, 9vw, 120px) 0; background: linear-gradient(135deg, #f2f7fb, #fff 52%, #edf6f3); }
   .blog-intro::before, .blog-intro::after { content: ""; position: absolute; z-index: -1; pointer-events: none; border-radius: 50%; filter: blur(12px); animation: blog-glow 12s ease-in-out infinite alternate; }
   .blog-intro::before { width: 32rem; height: 32rem; top: -15rem; left: -10rem; background: radial-gradient(circle, rgba(47,111,174,.16), transparent 68%); }
