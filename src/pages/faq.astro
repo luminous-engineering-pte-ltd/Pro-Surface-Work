@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { inlineContentParts } from '@/data/pageCopy';
@@ -35,6 +36,7 @@ const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, 
       <div class="eyebrow">FAQ</div>
       <h1>{content.heading}</h1>
       <p>{content.lead}</p>
+      <HeroRegistration />
     </div>
   </section>
 

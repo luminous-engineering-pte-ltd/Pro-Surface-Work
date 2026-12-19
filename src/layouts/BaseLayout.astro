@@ -177,33 +177,25 @@ const structuredData = buildSchema({ url, title, description, image: socialImage
         if (mobileServicesList instanceof HTMLElement) mobileServicesList.inert = !isOpen;
       });
 
-      document.querySelectorAll('.mobile-service-toggle').forEach((button) => {
-        button.addEventListener('click', () => {
-          const parent = button.closest('.mobile-service');
-          const isOpen = !parent?.classList.contains('is-open');
-          document.querySelectorAll('.mobile-service').forEach((category) => {
-            category.classList.remove('is-open');
-            category.querySelector('.mobile-service-toggle')?.setAttribute('aria-expanded', 'false');
-            const content = category.querySelector('.mobile-service-content');
-            if (content instanceof HTMLElement) content.inert = true;
-          });
-          parent?.classList.toggle('is-open', isOpen);
-          button.setAttribute('aria-expanded', String(isOpen));
-          const content = parent?.querySelector('.mobile-service-content');
-          if (content instanceof HTMLElement) content.inert = !isOpen;
-          if (isOpen && parent) {
-            window.setTimeout(() => {
-              const panel = document.querySelector('.mobile-panel');
-              if (!(panel instanceof HTMLElement)) return;
-              const categoryTop = parent.getBoundingClientRect().top;
-              const panelTop = panel.getBoundingClientRect().top;
-              const categoryBottom = parent.getBoundingClientRect().bottom;
-              const panelBottom = panel.getBoundingClientRect().bottom;
-              if (categoryBottom > panelBottom || categoryTop < panelTop) {
-                panel.scrollTo({ top: panel.scrollTop + categoryTop - panelTop - 8, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-              }
-            }, 280);
-          }
+      // Cache each category once; a tap only updates it and the previously open category.
+      // CSS reverses in-flight transitions without timers, measurements or queued scrolls.
+      const mobileCategories = Array.from(document.querySelectorAll('.mobile-service')).map((element) => ({
+        element,
+        button: element.querySelector('.mobile-service-toggle'),
+        content: element.querySelector('.mobile-service-content'),
+      }));
+      let openCategory = null;
+      const setCategoryOpen = (category, isOpen) => {
+        category.element.classList.toggle('is-open', isOpen);
+        category.button?.setAttribute('aria-expanded', String(isOpen));
+        if (category.content instanceof HTMLElement) category.content.inert = !isOpen;
+      };
+      mobileCategories.forEach((category) => {
+        category.button?.addEventListener('click', () => {
+          const isOpen = openCategory !== category;
+          if (openCategory) setCategoryOpen(openCategory, false);
+          if (isOpen) setCategoryOpen(category, true);
+          openCategory = isOpen ? category : null;
         });
       });
 

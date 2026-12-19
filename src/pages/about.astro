@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DocumentSections from '@/components/DocumentSections.astro';
@@ -16,6 +17,7 @@ const lead = page.intro.find((block) => block.kind === 'paragraph')?.text;
       <div class="eyebrow">Pro Surface Works</div>
       <h1>{heading}</h1>
       <p>{lead}</p>
+      <HeroRegistration />
     </div>
   </section>
   <section class="section intro-section">

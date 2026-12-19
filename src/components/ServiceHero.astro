@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import CTAIcon from '@/components/CTAIcon.astro';
 import { heroStyle } from '@/data/images';
 
@@ -22,10 +23,12 @@ const { image, eyebrow, heading, paragraphs, overview = false } = Astro.props;
         {paragraphs.map((text) => <p>{text}</p>)}
       </div>
     )}
-    <div class="hero-actions">
-      <a class="btn light quote-cta" href="/contact/">Get a Free Quote <CTAIcon name="clipboard-pen-line" /></a>
-      <a class="btn email-cta" href="mailto:support@prosurfaceworks.com"><CTAIcon name="mail" /> Email Us</a>
-    </div>
+    <HeroRegistration>
+      <div class="hero-actions">
+        <a class="btn light quote-cta" href="/contact/">Get a Free Quote <CTAIcon name="clipboard-pen-line" /></a>
+        <a class="btn email-cta" href="mailto:support@prosurfaceworks.com"><CTAIcon name="mail" /> Email Us</a>
+      </div>
+    </HeroRegistration>
   </div>
 </section>
 

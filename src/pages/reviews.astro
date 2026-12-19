@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import ReviewCards from '@/components/ReviewCards.astro';
@@ -48,10 +49,12 @@ const schema = [
       <div class="eyebrow">Customer experiences</div>
       <h1>Pro Surface Works Reviews: What Our Customers Say</h1>
       <p>Letting someone sand your parquet or grind your marble is a big decision. Once the top layer is gone, it does not come back, so it makes sense to see how other jobs turned out before you book.</p>
-      <div class="hero-actions">
-        <a class="btn light" href="#google-reviews">Read customer reviews</a>
-        <a class="btn ghost" href="#leave-a-review">Leave a review</a>
-      </div>
+      <HeroRegistration>
+        <div class="hero-actions">
+          <a class="btn light" href="#google-reviews">Read customer reviews</a>
+          <a class="btn ghost" href="#leave-a-review">Leave a review</a>
+        </div>
+      </HeroRegistration>
     </div>
   </section>
 

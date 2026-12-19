@@ -10,3 +10,5 @@ dist/
 public/optimized/
 src/data/image-manifest.json
 artifacts/lighthouse/
+test-results/
+playwright-report/

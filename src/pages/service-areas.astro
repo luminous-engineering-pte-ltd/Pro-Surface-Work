@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DocumentSections from '@/components/DocumentSections.astro';
@@ -52,7 +53,9 @@ const page: CopyPage = {
       <div class="eyebrow">Service Areas</div>
       <h1>{content.heading}</h1>
       <p>{content.lead}</p>
-      <div class="hero-actions"><a class="btn light" href="/contact/">{content.ctaLabel}</a></div>
+      <HeroRegistration>
+        <div class="hero-actions"><a class="btn light" href="/contact/">{content.ctaLabel}</a></div>
+      </HeroRegistration>
     </div>
   </section>
   <DocumentSections page={page} />

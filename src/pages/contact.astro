@@ -1,4 +1,5 @@
 ---
+import HeroRegistration from '@/components/HeroRegistration.astro';
 import { heroStyle } from '@/data/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import RegistrationBadge from '@/components/RegistrationBadge.astro';
@@ -12,6 +13,7 @@ const heroImage = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?
       <div class="eyebrow">Contact</div>
       <h1>Request a floor polishing quote in Singapore.</h1>
       <p>Share the surface type, current condition and photos so Pro Surface Works can recommend the right service.</p>
+      <HeroRegistration />
     </div>
   </section>
   <RegistrationBadge />

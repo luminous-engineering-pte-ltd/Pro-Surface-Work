@@ -1,0 +1,54 @@
+---
+const hasActions = Astro.slots.has('default');
+---
+
+<div class:list={['hero-registration', { 'has-actions': hasActions }]}>
+  <slot />
+  <div class="uen-detail">
+    <svg class="uen-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M12 3 4.5 6v5.5c0 4.3 3.1 7.6 7.5 9.5 4.4-1.9 7.5-5.2 7.5-9.5V6L12 3Z" />
+    </svg>
+    <span>UEN: 53536999M</span>
+  </div>
+</div>
+
+<style>
+  .hero-registration { width: 100%; max-width: 100%; }
+  .has-actions :global(.hero-actions) { width: fit-content; max-width: 100%; }
+  .uen-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+    color: #F7E4BC;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: .07em;
+    white-space: nowrap;
+    text-shadow: 0 0 10px rgb(225 184 98 / 28%), 0 1px 3px rgb(0 0 0 / 45%);
+  }
+  .uen-detail::before, .uen-detail::after {
+    content: '';
+    flex: 0 1 28px;
+    height: 1px;
+    background: linear-gradient(90deg, #a9813f, #f7e4bc, #b78e48);
+    opacity: .8;
+    box-shadow: 0 0 6px rgb(225 184 98 / 20%);
+  }
+  .uen-shield {
+    width: 18px;
+    height: 20px;
+    flex: 0 0 18px;
+    color: #d9b875;
+    filter: drop-shadow(0 0 4px rgb(225 184 98 / 25%));
+  }
+  @media (max-width: 520px) {
+    .has-actions :global(.hero-actions) { width: 100%; }
+    :global(.home-hero) .has-actions :global(.hero-actions) { max-width: 290px; }
+    :global(.service-hero) .has-actions :global(.hero-actions) { max-width: 390px; }
+    .uen-detail { gap: 8px; font-size: 13px; }
+    .uen-detail::before, .uen-detail::after { flex-basis: 22px; }
+  }
+</style>
