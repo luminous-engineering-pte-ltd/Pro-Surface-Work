@@ -1,7 +1,8 @@
 {
   "scripts": {
     "test:contact": "node --test tests/contact.test.cjs",
-    "test:navigation": "playwright test",
+    "test:navigation": "playwright test navigation.spec.cjs",
+    "test:contact:ui": "playwright test contact.spec.cjs --project=android-chrome --project=iphone-webkit --project=desktop-chrome",
     "dev": "node scripts/optimize-images.mjs && astro dev --host 127.0.0.1",
     "build": "node scripts/optimize-images.mjs && node scripts/generate-redirects.mjs && astro build",
     "check:seo": "node scripts/check-seo.mjs",

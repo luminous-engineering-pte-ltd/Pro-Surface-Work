@@ -81,7 +81,7 @@ function createHandler({ env = process.env, createTransport = nodemailer.createT
         throw new Error('Recipient not accepted');
       }
       logger.info('contact_email_accepted', { messageId: result.messageId });
-      return reply(200, { ok: true, message: 'Thank you. Your enquiry has been accepted by our email service. We will be in touch soon.' });
+      return reply(200, { ok: true, message: 'Thank you! Your message has been sent. Our support team will get back to you as soon as possible.' });
     } catch (error) {
       // Do not log SMTP responses, credentials or enquiry contents.
       logger.error('contact_email_failed', { code: /^[A-Z_]+$/.test(error.code || '') ? error.code : 'SEND_FAILED' });

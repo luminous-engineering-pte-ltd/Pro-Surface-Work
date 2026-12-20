@@ -1,78 +1,85 @@
-# Contact email delivery
+# Contact form email delivery
 
-Status: implementation tested locally; production delivery is NOT verified or resolved.
+## Current implementation
 
-## Root cause
+The contact page sends directly from the browser to Web3Forms over HTTPS. It can
+run on any static website host; no Vercel function or SMTP password is required.
+The Web3Forms form must have **support@prosurfaceworks.com** as its recipient.
+The public access key identifies that form and is embedded when Astro builds.
+The mailbox owner supplied the form key on 20 December 2026; it is configured
+in `src/pages/contact.astro`, so deployment needs no environment variables.
 
-The live `/contact/` HTML and source form had neither an action nor a method, and
-no JavaScript submission listener, backend API or mail transport existed. The
-browser defaulted to GET on the current page, putting fields in the query string
-without sending an email. This was a missing delivery implementation.
+All nine enquiry fields are sent, with the customer's email used by Web3Forms as
+Reply-To. The subject is `New website quote enquiry — Pro Surface Works`. An
+unchecked honeypot complements Web3Forms' spam filtering.
 
-## Implementation
+The page shows a sending state and prevents duplicate submissions while waiting.
+Only an HTTP success with JSON `success: true` shows:
 
-- `api/contact.js` is a Vercel Node function, separate from the static Astro pages.
-- `server/contact.cjs` validates input and sends all nine fields as plain text
-  using authenticated SMTP with TLS and certificate verification enforced.
-- Recipient is fixed to `support@prosurfaceworks.com`; customer email is Reply-To.
-  From must belong to `prosurfaceworks.com` and be authorized by the mail provider.
-- Success requires SMTP acceptance for the recipient. Missing configuration,
-  authentication errors and SMTP rejection return errors. The browser preserves
-  entered data on errors and prevents repeat clicks while sending.
-- Credentials are runtime server variables; no PUBLIC_ variables or client secrets.
-  Logs contain only a message ID or sanitized failure code, not enquiry contents.
-- The existing layout, metadata and static rendering are preserved. The hidden
-  honeypot and origin checks provide basic abuse filtering; configure production
-  firewall rate limits for POST `/api/contact` as appropriate for traffic.
+> Thank you! Your message has been sent.
+> Our support team will get back to you as soon as possible.
 
-## Production configuration and completion
+The confirmation receives focus and scrolls into view on desktop and mobile.
+Rejected submissions, missing configuration, invalid responses, connection errors
+and a 45-second timeout preserve the customer's fields and display retry guidance
+plus email and WhatsApp links. No automatic retry is used, because a timed-out
+request may already have been accepted. Native HTML submission (without
+JavaScript) uses Web3Forms' hosted confirmation page.
 
-1. Use the Vercel project actually serving `www.prosurfaceworks.com`. The locally
-   authenticated account has an older `pro-surface-work` project but cannot inspect
-   the live domain deployment; do not assume these are the same deployment.
-2. Set SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and SMTP_FROM in that project's
-   server environment. `.env.example` shows Hostinger defaults based on DNS.
-   Confirm the actual account/provider settings; store the password securely.
-3. Run `node --env-file=.env scripts/verify-smtp.cjs` with an ignored local file,
-   or run that verifier in a secure server environment. It tests authentication
-   without sending a message. Never commit the environment file.
-4. Deploy the repository including root `api/` and `server/`, not only `dist/`.
-   `npm run build` builds static pages; `vercel dev` is needed to exercise the
-   Vercel function locally. Astro dev/preview alone do not serve the function.
-5. Submit the production contact form with every field populated and a unique
-   test identifier in the message. Record HTTP status and the SMTP message ID.
-6. Open the support mailbox and locate the test in Inbox (not only Spam or a
-   provider queue). Check every field and Reply-To, then inspect Authentication-
-   Results for SPF, DKIM and DMARC alignment. Record receipt and headers before
-   marking resolved. SMTP acceptance alone does not prove inbox delivery.
+## One-time setup
 
-## DNS observations, 17 December 2026
+1. Create a free account at https://app.web3forms.com/ using
+   **support@prosurfaceworks.com**. The mailbox owner must accept the provider's
+   terms and complete email verification.
+2. Create a form named **Pro Surface Works contact** and verify its notification
+   recipient is **support@prosurfaceworks.com**. Copy its public access key.
+3. The current form key is already configured in `src/pages/contact.astro`.
+   To use a different form, update that public identifier or override it with
+   `PUBLIC_WEB3FORMS_ACCESS_KEY` in the **build environment**. `.env.example`
+   documents the optional override. This identifier is intended for browser use.
+4. Rebuild with `npm run build` and deploy `dist/` using the site's normal workflow.
+   Changing the environment variable alone does not update an existing build.
+5. Submit a clearly labelled test through the deployed `/contact/` page. Verify
+   the sent confirmation, receipt in the support Inbox, all nine field values and
+   Reply-To before calling production delivery verified. API acceptance does not
+   independently prove Inbox receipt.
 
-- MX: `mx1.hostinger.com` (priority 5), `mx2.hostinger.com` (priority 10).
-- SPF: `v=spf1 include:_spf.mail.hostinger.com ~all`.
-- DKIM: `hostingermail-a`, `hostingermail-b`, `hostingermail-c` selectors point to
-  corresponding `*.dkim.mail.hostinger.com` CNAMEs; public key records resolve.
-- DMARC: `v=DMARC1; p=none` (monitoring policy).
+As checked on 20 December 2026, Web3Forms' free plan allows **250 submissions per
+month**, with unlimited forms and domains. Once the quota is exhausted it stops
+accepting submissions until the next month or a plan upgrade. Monitor usage in
+its dashboard. Submitted enquiries are processed and stored by Web3Forms; review
+its retention settings and ensure the site's privacy disclosure covers it.
 
-These public records exist. Actual sender authorization, domain status in the
-provider account, authentication and signed-message alignment remain unverified.
-Do not add a second SPF record or change DMARC enforcement without checking all
-legitimate senders. Hostinger credentials and support inbox access were unavailable.
+## Verification and current limitations
 
-## Test results
+- On 20 December 2026, live HTTP headers and `www` DNS confirmed Vercel hosting.
+- A labelled diagnostic POST to the live `/api/contact` returned HTTP 503. In the
+  existing handler this indicates missing or invalid SMTP configuration.
+- FormSubmit was evaluated but not selected: submission requests timed out in
+  both command-line and browser checks. Activation email receipt was not verified.
+- Web3Forms mailbox verification and form creation are complete, and the real
+  public key is configured in the source. The provider's form settings confirm
+  `support@prosurfaceworks.com` is the sole recipient.
+- A real browser submission from the rebuilt local contact page succeeded on
+  20 December 2026 at approximately 22:23 Asia/Dhaka. The page displayed the sent
+  confirmation and cleared the fields. Web3Forms recorded one non-spam submission
+  named `Website delivery test — no quote needed`; its message identifier is
+  `PSW-20261220-WEB3FORMS-01`. This was a real provider request, not a mocked test.
+- Production deployment and support mailbox Inbox receipt remain pending
+  verification. The Web3Forms submissions inbox is not the recipient mailbox.
+- `npm run test:contact:ui` runs desktop Chrome, Android Chrome and iPhone WebKit
+  tests: all 27 passed on 20 December 2026. Provider calls are intercepted; no real emails are sent. The web server
+  uses an explicitly fake public key for these tests only.
+- `npm run test:contact` covers the optional legacy SMTP handler, including local
+  SMTP protocol acceptance/rejection: all three passed on 20 December 2026.
+  These tests do not prove production delivery.
 
-- `npm run test:contact`: passes, including real SMTP protocol exchange against
-  a local test server with authentication, all field contents, Reply-To,
-  final DATA rejection, failed authentication, validation, configuration failure
-  and recipient acceptance checks. This server does not deliver to a real inbox.
-- `npm run build`: passes.
-- `npm run check:seo`: passes (36 pages and 135 hosting redirects).
-- `smtp.hostinger.com:465`: TLS 1.3 connection established with certificate
-  validation successful. No account authentication attempted without credentials.
-- `npm run check:performance`: fails on an unchanged blog image without width
-  metadata in `how-often-should-you-polish-marble-floors`; unrelated to this change.
-- Production deployment, production SMTP authentication, browser end-to-end test
-  and recipient Inbox receipt: pending required access/configuration.
+The old `api/contact.js`, `server/contact.cjs` and `scripts/verify-smtp.cjs` remain
+available for a future SMTP deployment, but the contact page does not call them.
+Their `SMTP_*` settings are optional and unrelated to Web3Forms setup.
 
-Implementation references: [Nodemailer SMTP](https://nodemailer.com/smtp) and
-[Vercel Node functions](https://vercel.com/docs/functions/runtimes/node-js).
+## Provider references
+
+- [Installation and public form keys](https://docs.web3forms.com/getting-started/installation)
+- [Free plan, quotas and retention](https://web3forms.com/pricing)
+- [Privacy policy](https://web3forms.com/privacy)
