@@ -47,10 +47,14 @@ test('sends all fields once and shows a visible, accessible confirmation only af
   await expect(button).toBeDisabled();
   await expect(button).toHaveText('Sending your message…');
   await expect(status).toHaveAttribute('data-state', 'sending');
+  expect(await page.evaluate(() => window.dataLayer.filter(item => item?.event === 'web3forms_submit_success'))).toEqual([]);
   await expect(page.locator('[name="name"]')).toHaveValue(enquiry.name);
   await page.locator('form.contact-form').evaluate(form => form.requestSubmit());
   release();
   await expect(status).toHaveAttribute('data-state', 'success');
+  expect(await page.evaluate(() => window.dataLayer.filter(item => item?.event === 'web3forms_submit_success'))).toEqual([
+    { event: 'web3forms_submit_success', form_id: 'quote-request', form_name: 'Quote request form', form_provider: 'Web3Forms' },
+  ]);
   expect(requests).toBe(1);
   expect(payload).toMatchObject({ ...enquiry, service, access_key: '00000000-0000-0000-0000-000000000000', from_name: 'Pro Surface Works website' });
   expect(payload.subject).toContain('quote enquiry');
@@ -100,6 +104,7 @@ for (const failure of ['server error', 'provider rejection', 'invalid response',
       await page.clock.fastForward(45001);
     }
     await expect(status).toHaveAttribute('data-state', 'error');
+    expect(await page.evaluate(() => window.dataLayer.filter(item => item?.event === 'web3forms_submit_success'))).toEqual([]);
     await expect(status).toContainText('Your details are still here.');
     await expect(status).toBeFocused();
     await expect(status.getByRole('link', { name: 'Email support' })).toHaveAttribute('href', 'mailto:support@prosurfaceworks.com');
